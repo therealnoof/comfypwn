@@ -336,7 +336,7 @@ footer.site .wrap{border-top:1px solid var(--line);padding-top:18px}
     <svg class="floppy" viewBox="0 0 64 64" aria-hidden="true"><path d="M6 4h38l14 14v42H6z" fill="none" stroke="#8f88c4" stroke-width="3"/><path d="M14 4h26v18H14z" fill="none" stroke="#8f88c4" stroke-width="3"/><path d="M12 32h40v22H12z" fill="none" stroke="#8f88c4" stroke-width="3"/></svg>
     <div class="wordmark"><b>COMFYPWN</b><span>.com — critical CVE feed</span></div>
   </div>
-  <div class="pills"><span class="pill live">● PUBLIC FEED</span><span class="pill">UPDATED DEC 2</span><span class="pill accent">6,063 CVEs tracked</span><a class="pill link" href="#sources">SOURCES ↗</a></div>
+  <div class="pills"><span class="pill live">● PUBLIC FEED</span><span class="pill">UPDATED DEC 2</span><span class="pill accent">6,094 CVEs tracked</span><a class="pill link" href="#sources">SOURCES ↗</a></div>
 </div><div class="hazard"></div></header>
 
 <main class="wrap" id="feedView">
@@ -370,7 +370,7 @@ footer.site .wrap{border-top:1px solid var(--line);padding-top:18px}
         <div class="crt-stand" aria-hidden="true"></div>
         <div class="crt-base" aria-hidden="true"></div>
       </div>
-      <p class="crt-caption">Latest scan 11:30 AM ET — total 6,055 → 6,063 (8 new: Docker MCP Gateway 9.2 unauth endpoints + 9.0 container escape, HHVM 9.8 deserialization RCE, WGDashboard 9.8 unauth filesystem access exploited per VulnCheck, Keycloak Operator 8.1 secret exposure, anymd 8.8 SSRF, Oracle RDBMS 8.8 + VPD 8.1 CPU catch-ups).</p>
+      <p class="crt-caption">Latest scan 12:30 PM ET — +31 new CVEs (6,063 → 6,094): vBulletin2Shell 9.8 unauth RCE with public PoC, WatchGuard Endpoint Security ×10 incl. two 10.0 kernel POP3 RCEs, Palmr admin-takeover trio, SimpleSAMLphp signature bypass. First public PoC for Tinyauth 137182. No new CISA KEV; EPSS above-threshold steady at 180.</p>
       <noscript><p class="crt-caption">Top priority: CVE-2026-14676 PostgreSQL (8.8, pg_stat_statements heap-based buffer overflow -> authenticated remote code execution, fixed in 18.6, NOT in CISA KEV, EPSS 0.00436) · CVE-2026-101567 Oracle Cost Management (8.8, improper access control — low-privileged attacker takeover, fixed in October 2026 CPU, NOT in CISA KEV, EPSS 0.00464) · CVE-2026-127215 Kanbanz (8.6, broken access control via admin-ajax handlers, fixed in 1.0.3, NOT in CISA KEV, EPSS unscored) · CVE-2026-127214 Flowise (8.5, SSRF bypass via Custom Function sandbox subpath import, NO FIX CONFIRMED, NOT in CISA KEV, EPSS unscored) · CVE-2026-101534 Oracle EDI Gateway (8.5, improper access control — complete data access, fixed in October 2026 CPU, NOT in CISA KEV, EPSS 0.00211) · CVE-2026-68551 Budget Board (8.3, OIDC account takeover via email-only linking with no email_verified check, fixed in 3.6.2, NOT in CISA KEV, EPSS unscored) · CVE-2026-124822 Easy DragDrop File Uploader (10.0, unauthenticated arbitrary file deletion incl. wp-config.php via path traversal, fixed in 1.1.10, NOT in CISA KEV, EPSS 0.00146) · CVE-2026-114713 UnrealIRCd (8.6, server-to-server command injection with server authority, ADDED TO CISA KEV Nov 13 — EXPLOITED IN THE WILD, federal deadline Nov 16, fixed in 6.2.7.1) · CVE-2026-123039 Check Point Gaia (7.8, DynamicCLI local privilege escalation to root, ADDED TO CISA KEV Nov 13 — EXPLOITED IN THE WILD, federal deadline Nov 16, fixed in Jumbo Hotfix Takes) · CVE-2026-124763 WooCommerce Wishlist (9.1, unauthenticated arbitrary site-option overwrite, NO FIX CONFIRMED, NOT in CISA KEV, EPSS 0.00100) · CVE-2026-82414 BACnet Stack (8.8, MS/TP COBS out-of-bounds write, fixed in 1.4.6 / 1.5.1 / 1.6.1 / 1.7.0, NOT in CISA KEV, EPSS unscored) · CVE-2026-116059 LetsRecover (8.6, unauthenticated SQL injection, NO FIX CONFIRMED, NOT in CISA KEV, EPSS 0.00173) · CVE-2026-102612 BACnet Stack (8.1, BACnet/SC hub never requires a client certificate, fixed in 1.4.6 / 1.5.2 / 1.6.1 / 1.7.0, NOT in CISA KEV, EPSS unscored) · Rescored: CVE-2026-118063 + CVE-2026-118064 + CVE-2026-124833 + CVE-2026-126119 now 9.8, CVE-2026-123711 now 8.1 · CVE-2026-123965 Jet Admin (9.9, prompt injection exposes .env files and exfiltrates credentials, mitigated server-side — no versioned fix, NOT in CISA KEV, EPSS unscored) · CVE-2026-129171 NginxPulse (9.8, unauthenticated SQL injection via /api/stats/:type -> DB read and server file read/write via PostgreSQL superuser functions, fixed in 1.6.26, NOT in CISA KEV, EPSS unscored) · CVE-2026-121289 Arista EOS (9.8, BGP stack buffer overflow -> BGP agent crash / possible arbitrary code execution, fixed in 4.37.0F / 4.36.3M / 4.35.7M / 4.34.9M / 4.33.11M and later, NOT in CISA KEV, EPSS 0.00644) · CVE-2026-43125 Linux kernel DLM (9.8, out-of-bounds write via unvalidated len in dlm_dump_rsb_name() -> kernel memory corruption / possible RCE, fixed in 6.12.75 / 6.18.16 / 6.19.6, NOT in CISA KEV, EPSS 0.00538) · CVE-2026-121367 Arista EOS (9.6, RIPv2 silently enabled on management interfaces -> unauthenticated route injection to management IP, fixed in 4.36.3M / 4.35.7M / 4.34.9M / 4.33.11M and later — 4.37.0F still affected, NOT in CISA KEV, EPSS 0.00292) · CVE-2026-129165 Tactical RMM (9.4, arbitrary file read via report template preview -> SECRET_KEY theft -> runscript commands to every managed agent, NO FIX CONFIRMED, NOT in CISA KEV, EPSS unscored) · CVE-2026-129167 Seafile SeaDoc (9.2, absolute path traversal -> unauthenticated RCE via confluence-to-wiki ZIP extraction, fixed in 2.0.11 / 3.0.8, NOT in CISA KEV, EPSS unscored) · CVE-2026-129161 Dromara free-fs (9.1, password-reset code brute-force -> account takeover, NO FIX CONFIRMED, NOT in CISA KEV, EPSS unscored) · CVE-2026-42496 Perl Archive::Tar (9.1, extracts symlinks with attacker-controlled targets outside the extraction directory, fixed in 3.08, NOT in CISA KEV, EPSS 0.00502) · CVE-2026-129110 sysPass (9.8, unauthenticated reinstallation RCE via install/install, fix PR #360 merged — release unconfirmed, NOT in CISA KEV, EPSS unscored) · CVE-2026-63079 RBH Integra32 (9.8, unauthenticated .NET Remoting deserialization RCE as SYSTEM, PUBLIC POC, NO FIX stated, NOT in CISA KEV, EPSS unscored) · CVE-2026-95377 Zenitel EdgeAudioClient (9.4, OS command injection as root via rogue DHCP option 66, fixed in 9.6.3.0 / 10.1.3.0, NOT in CISA KEV, EPSS unscored) · CVE-2024-58406 Huatian OA8000 (8.7, unauthenticated path traversal -> arbitrary file read, EXPLOITED — Shadowserver-observed 2024, NO FIX stated, NOT in CISA KEV, EPSS unscored) · CVE-2026-129099 + CVE-2026-129100 + CVE-2026-129101 + CVE-2026-129102 + CVE-2026-129103 Cudy TR3000 (8.6 x5, authenticated-admin RCE as root, fixed in 2.5.42, NOT in CISA KEV) · CVE-2026-95614 Zenitel Connect (9.3, rsyslog watcher -> root command execution on host, fixed in 1.11.0) · CVE-2026-95615 Zenitel Connect (8.7, OS command injection as root via audio messages API, fixed in 1.11.0) · CVE-2026-95613 Zenitel Connect (8.6, pREST JWT forgery -> PostgreSQL superuser, fixed in 1.11.0) · CVE-2026-95378 Zenitel turbineweb (8.6, authenticated-admin path traversal -> arbitrary file write as root, fixed in 10.1.3.0) · CVE-2026-52788 BACnet Stack (8.8, BSC address-resolution OOB writes, fixed in 1.4.5 / 1.5.1 / 1.6.0) · CVE-2026-49990 BACnet Stack (8.6, AtomicReadFile/WriteFile OOB read/write, fixed in 1.4.5 / 1.5.1) · CVE-2026-58498 BACnet Stack (8.6, router-ipv6 global buffer overflow, fixed in 1.4.5 / 1.5.1 / 1.6.0) · CVE-2026-55335 Android Pixel (9.8, use-after-free -> remote code execution, no user interaction, fixed in Pixel November 2026 bulletin) · CVE-2026-126274 NocoDB (9.3, stored XSS -> session token theft, fixed in 2026.08.0) · CVE-2026-126945 Zipline (9.3, stored XSS, fixed in 4.5.1) · CVE-2026-126306 EspoCRM (8.6, stored XSS via SVG -> administrator actions, fixed in 9.3.11 / 10.0.8) · CVE-2026-126451 OpenEMR (8.5, stored XSS in staff sessions, fixed in 8.5.0) · CVE-2026-127084 Teable (8.5, stored XSS via attachments, fixed in 2026-10-12 release) · CVE-2026-113563 Adobe Audition (8.6, code execution via malicious file, fixed in 26.5.3 / 27.0) · CVE-2026-125755 Nodemailer (8.3, recipient domain-restriction bypass, fixed in 10.4.1) · CVE-2026-116417 Dell PowerScale InsightIQ (8.1, weak password requirements, fixed in 6.4.1) · CVE-2026-109091 X.Org (7.8, EDID Display-Range buffer overflow, fixed in 24.1.15 / 21.1.26) · CVE-2026-125851 Hotel Booking Lite (9.9, unrestricted file upload -> web shell, authenticated, NO FIX stated in CVE record, NOT in CISA KEV, EPSS unscored) · CVE-2026-109445 PLANET GS-5220-8P2T2S (9.8, unauthenticated stack buffer overflow via webstax_auth cookie -> memory corruption, fixed in firmware 3.2412b261008, NOT in CISA KEV, EPSS unscored) · CVE-2026-125855 ELEX HelpDesk (9.8, unauthenticated PHP object injection, fixed in 3.4.0, NOT in CISA KEV, EPSS unscored) · CVE-2026-55362 + CVE-2026-56971 + CVE-2026-57047 + CVE-2026-58681 + CVE-2026-58722 + CVE-2026-58799 Android (9.8 x6, remote code execution / remote escalation of privilege, November 2026 bulletin, fixed in SPL 2026-11-01, NOT in CISA KEV) · CVE-2026-128908 DJI AeroScope Mobile (8.8, OS command injection as root via management service, PUBLIC POC — researcher disclosure repo, NO FIX — product discontinued, NOT in CISA KEV, EPSS unscored) · CVE-2026-128909 DJI AeroScope Mobile (8.8, firmware update signature bypass -> persistent root code execution, PUBLIC POC, NO FIX — product discontinued, NOT in CISA KEV, EPSS unscored) · CVE-2026-123975 Grid Community Toolkit (8.7, heap out-of-bounds write in globus_gss_assist -> heap corruption / crash, fixed in GCT 6.2.20261111 / globus-gss-assist 12.9, NOT in CISA KEV, EPSS unscored) · CVE-2026-109093 + CVE-2026-109094 X.Org xwayland (8.5 x2, stack buffer overflow -> code execution in X server / integer overflow buffer overread, fixed in xwayland 24.1.15 / X Server 21.1.26, NOT in CISA KEV, EPSS unscored) · NOW EXPLOITED CVE-2026-6510 InfusedWoo Pro (9.8, unauthenticated privilege escalation to administrator via iwar_save_recipe, VulnCheck KEV-listed 2026-11-13 with Patchstack-reported exploitation, NOT in CISA KEV, fix not stated — update to latest) · NOW EXPLOITED CVE-2026-53753 crawl4ai (9.8, AST sandbox escape -> pre-auth RCE in the Docker API, VulnCheck KEV-listed 2026-11-13, NOT in CISA KEV, fixed in 0.8.7) · NOW EXPLOITED CVE-2026-108291 Affiliates (9.8, PHP object injection, VulnCheck KEV-listed 2026-11-13, NOT in CISA KEV, fixed in 7.1.0) · NOW EXPLOITED CVE-2026-110628 Kan (9.2, unauthenticated SSRF, VulnCheck KEV-listed 2026-11-13, NOT in CISA KEV, fix merged in PR 590, release unconfirmed) · NOW EXPLOITED CVE-2026-112820 Academist Core (8.1, local file inclusion, VulnCheck KEV-listed 2026-11-13, NOT in CISA KEV, fix not stated) · NOW EXPLOITED CVE-2025-39506 Nasa Core (8.1, local file inclusion, VulnCheck KEV-listed 2026-11-13, NOT in CISA KEV, fix not stated) · NOW EXPLOITED CVE-2026-124218 Elementor file-upload plugin (8.2, arbitrary file deletion, newly VulnCheck KEV-listed 2026-11-13, NOT in CISA KEV) · NOW EXPLOITED CVE-2026-111402 Tribulant Newsletters (9.3, unauthenticated SQL injection, newly VulnCheck KEV-listed 2026-11-13, NOT in CISA KEV, fixed in 4.18.2) · NOW EXPLOITED 4EverAble2Shell (pre-CVE — N-able N-central unauthenticated RCE as root; cryptominers on 21 live servers on Nov 12, 19 on Hotfix 2; no fix yet; Legacy API must be enabled) · NOW EXPLOITED CVE-2026-82845 Masteriyo LMS (9.9, PHP object injection via deserialized user metadata -&gt; arbitrary code execution (Subscriber+), VulnCheck KEV-listed 2026-11-12 with reported exploitation, NOT in CISA KEV, fixed in 3.4.1, EPSS 0.00638) · NOW EXPLOITED CVE-2026-62107 Masteriyo LMS (8.8, deserialization of untrusted data -&gt; PHP object injection -&gt; RCE, VulnCheck KEV-listed 2026-11-12 with reported exploitation, NOT in CISA KEV, fixed in 3.4.1, EPSS 0.00518) · NOW EXPLOITED CVE-2026-123039 Check Point Gaia OS (7.8, DynamicCLI daemon runs as root on world-writable socket /tmp/dynamic_socket with no authentication -&gt; local root command execution, VulnCheck KEV-listed 2026-11-12 with reported exploitation, NOT in CISA KEV, fixed in R82.10 Jumbo Hotfix Take 51+ / R82.20 Take 11+ / R82 Take 131+ / R81.20 Take 174+, EPSS unscored) · CVE-2026-127073 + CVE-2026-127080 OpsTree BuildPiper (9.9 x2, privilege escalation to Kubernetes cluster-admin / improper authorization over arbitrary Kubernetes resources, fixed in 2.7.0, EPSS unscored) · CVE-2026-119077 ELEX HelpDesk (9.8, PHP object injection -&gt; RCE, no fixed version stated in CVE record, EPSS unscored) · NOW EXPLOITED CVE-2026-124010 Copeland/Dixell XWEB EVO (9.8, unauthenticated command injection via setuid-root xwconsole.cgi -> commands as root, VulnCheck KEV-listed 2026-11-13 with canary-reported exploitation, NOT in CISA KEV, fixed in 5.6.2, EPSS unscored) · CVE-2026-127277 Linksys EA8100 (10.0, SMB improper initialization -&gt; with Anonymous Access enabled, anonymous SMB sessions map to the admin account (guest = admin), full read/write, public exploit disclosed, NO FIX — vendor unresponsive, EPSS unscored) · CVE-2026-100397 Rucio (9.8, unauthenticated administrator impersonation through SSH challenge tokens -&gt; authenticate as any account including admins, CWE-287/CWE-305, fixed in 35.9.1 / 38.6.1 / 40.4.2 / 41.1.1, EPSS unscored) · CVE-2026-128067 Pillow (8.4, heap buffer overflow saving TIFF with libtiff when tags override image size -> memory disclosure into saved file / heap corruption with Predictor=2, fixed in 13.0.0, EPSS unscored) · NOW EXPLOITED CVE-2026-124014 Copeland/Dixell XWEB EVO (9.1, unauthenticated arbitrary file write -> modify system configuration /etc/xwebconfig.json, VulnCheck KEV-listed Nov 12 with canary-reported exploitation, NOT in CISA KEV, NO FIX — XWEB EVO end-of-service Mar 2026) · CVE-2026-39430 HP Poly EagleEye Cube USB (9.8, broken administrator authentication flow -> unauthenticated administrative actions incl. changing admin-level settings and exporting config files with internal credentials, NO fixed version confirmed) · CVE-2026-102643 AsyncSSH (8.8, SFTP chroot escape via double-leading-slash path, fixed in 2.24.1) · RESCORED CVE-2026-38601 codeskyblue gohttpserver (unscored -> 7.5, hardcoded session secret -> forge session cookies, impersonate any user, bypass OIDC) · CVE-2026-127208 datamodel-code-generator (8.8, code injection via crafted x-python-type annotation -> arbitrary code execution via eval() in Pydantic v2 model_rebuild(), fixed in 0.84.0) · CVE-2026-86322 Foreman (8.8, personal access token forgery — mint a token as any user incl. administrator and authenticate as them, fixed version unconfirmed) · CVE-2026-106018 Johnson Controls EasyIO FW (8.7, authentication bypass via alternate path/channel through 3.0b25, fixed version unconfirmed) · CVE-2026-126793 AWS Advanced Go Wrapper (8.6, untrusted search path -> privilege escalation to rds_superuser via a crafted function on connect, fixed in awssql/v2.0.3) · RESCORED CVE-2026-10859 IBM MQ (7.5 -> 8.8, ObjectMessage deserialization to code execution on consumer apps) · RESCORED CVE-2026-123285 JetBrains Datalore (6.3 -> 8.8, JVM options injection to command execution, fixed in 2026.3) · CVE-2026-124002 Copeland/Dixell XWEB EVO (9.8, pre-auth OS command injection via username, fixed in 5.7.0) · CVE-2026-124004 XWEB EVO (9.8, hardcoded backdoor password to full Administrator access, fixed in 5.6.2) · CVE-2026-124010 XWEB EVO (9.8, unauthenticated command injection via setuid-root xwconsole.cgi — commands as root, fixed in 5.6.2) · CVE-2026-124005 XWEB EVO (9.2, Administrator code-of-the-day derivable from MAC address + date, NO FIX stated — affected through 5.8.8, end-of-service) · CVE-2026-124006 XWEB EVO (9.2, predictable Linux root password, NO FIX stated) · CVE-2026-124007 XWEB EVO (9.2, pre-auth OS command injection via password field, fixed in 5.6.2) · CVE-2026-124012 XWEB EVO (9.2, hardcoded Administrator daily password, NO FIX stated) · CVE-2026-124014 XWEB EVO (9.1, unauthenticated arbitrary file write to /etc/xwebconfig.json, NO FIX stated) · CVE-2026-124013 XWEB EVO (8.8, authenticated OS command injection via api.lua, NO FIX stated) · CVE-2026-124008 XWEB EVO (8.6, authenticated OS command injection via devices.lua, NO FIX stated) · CVE-2026-124009 XWEB EVO (8.6, authenticated OS command injection via backup.lua as root, NO FIX stated) · CVE-2026-124003 XWEB EVO (8.5, setuid-root Lua CGI root command injection, fixed in 5.6.2) · CVE-2026-124015 XWEB EVO (8.2, authentication bypass via users.lua, NO FIX stated) · CVE-2026-107360 rubygem-safemode (9.6, jail allow-list bypass to arbitrary methods incl. host deletion, fixed version unconfirmed) · CVE-2026-68548 Algernon (9.4, auth-prefix bypass on case-insensitive filesystems to /admin, /repo, /data, fixed in 1.17.10) · CVE-2026-121265 SQL::Abstract (9.8, SQL injection via arrayref column value, fixed in 2.000003) · BACnet Stack batch (5 CVEs at 8.1–8.2, stack out-of-bounds writes, fixed in 1.4.4 / 1.5.1 / 1.6.0) · CVE-2026-123834 JetBrains Datalore (8.1, cross-workspace service-account use, fixed in 2026.4) · CVE-2026-125120 Mongoose (9.8, countDocuments sanitizeFilter bypass undermining count-based authorization, fixed in 6.13.11 / 7.8.12 / 8.24.3 / 9.9.2) · CVE-2026-61887 Intel TDX MigTD (9.4, SPDM rebind missing authentication to unauthenticated adjacent RCE in the Ring 0 hypervisor, fixed in MigTD 0.7.2) · CVE-2026-56712 Replicate Cog (9.3, SSRF via cog.File/cog.Path URL inputs, NO fixed release yet) · CVE-2026-18379 yggdrasil-worker-package-manager (8.8, path traversal in repository names to root worker file modification, fixed in upstream builds) · CVE-2026-96437 Kong Gateway Enterprise (8.2, ai-azure-content-safety plugin bypass on large request bodies, fixed in 3.13.0.12 / 3.14.0.11 / 3.15.0.4 / 3.16.0.1) · CVE-2026-126903 Chrome 157 ANGLE (8.1, origin-policy bypass via crafted HTML page, fixed in 157.0.8103.78) · CVE-2026-117551 jDownloads (10.0, RCE via frontend thumbnail file upload to PHP code execution, fixed in 4.1.8) · CVE-2026-127063 ScreenConnect RMM+ extension (9.3, static default API secret — unauthorized extension API access incl. commands to managed agents, NO patch — change the default secret) · CVE-2026-117543 jDownloads SSRF (8.9, redirect bypass of external-URL validation, fixed in 4.1.8) · CVE-2026-126197 pgEdge Postgres MCP Server (8.8, pl-do SQL injection past read_only, fixed in 1.1.0) · CVE-2026-126196 pgEdge Postgres MCP Server (8.1, read_only bypass, fixed in 1.1.0) · CVE-2026-126866 Chrome 157 Extensions (8.8, incorrect authorization to code inside the sandbox, fixed in 157.0.8103.78) · CVE-2026-126875 Chrome 157 V8 (8.1, origin-policy bypass, fixed in 157.0.8103.78) · CVE-2026-126896 Chrome 157 V8 (8.1, origin-policy bypass, fixed in 157.0.8103.78) · CVE-2026-61619 OWASP CRS (8.8, ReDoS detection bypass of 12 Unix RCE rules + CPU DoS, fixed in 3.3.10 / 4.25.1 / 4.28.0) · Google Chrome 157 stable batch (48 CVEs — seven at 9.6 are sandbox escapes: ANGLE, Skia, FileSystem, ServiceWorker and Passwords flaws; forty-one at 8.8; all fixed in 157.0.8103.78) · CVE-2026-121687 FrodoBots EarthRover Mini+ (9.8, unauthenticated interfaces — REST API, ADB root shell on 5555, SSH — NO FIX published) · CVE-2026-123753 Apache Axis2/Java SSRF (9.1, unauthenticated via WS-Addressing ReplyTo/FaultTo, fixed in 2.0.2) · PostgreSQL November security release (35 CVEs at 8.0–8.8 — 32 at 8.8, two at 8.1, one at 8.0 — most yield code execution as the database OS user for an authenticated database user / object creator, fixed in 18.7 / 17.12 / 16.16 / 15.20 / 14.25, EPSS unscored) · CVE-2026-30849 MantisBT (9.8, unauthenticated SOAP API authentication bypass to admin impersonation on MySQL backends, newly VulnCheck KEV-listed — exploited, fixed in 2.28.1, EPSS 0.01799 / 78.8th percentile) · CVE-2026-57714 LatePoint (9.3, blind SQL injection through 5.6.3, newly VulnCheck KEV-listed — exploited, fixed in 5.6.4, EPSS 0.004 / 34.76th percentile) · CVE-2026-54825 wpDataTables (9.3, blind SQL injection through 7.4, newly VulnCheck KEV-listed — exploited, fixed in 7.4.1, EPSS 0.004 / 34.76th percentile) · CVE-2026-120869 Citrix NetScaler Console (9.4 vendor / 9.3 NVD, unauthenticated authentication bypass to restricted resources, fixed in 14.1-74.34 and later, EPSS unscored) · CVE-2026-116835 Octopus Server (8.7, OIDC custom-claims signed-token impersonation of another project, fixed in 2026.2.13503 / 2026.3.15894, EPSS unscored) · CVE-2026-124627 Octopus Server (8.7, LDAP identity injection during invitation — another user’s team memberships and permissions, fixed in 2026.2.13526 / 2026.3.15926, EPSS unscored) · CVE-2026-124628 Octopus Server (8.7, disabled LDAP self-service identity editing bypass — possible full admin escalation, fixed in 2026.2.13526 / 2026.3.15936, EPSS unscored) · CVE-2026-107484 Check Point Gaia Portal (7.3, authenticated non-admin to full administrative control, fixed in R82.20 / Jumbo Hotfix Take 52 (R82.10) / Take 132 (R82) / Take 174 (R81.20), EPSS unscored) · CVE-2026-125285 TIBCO Platform Self-Hosted Control Plane (8.8, authentication bypass via improper request validation in the Router component — impersonate users, access identity records across the user directory, reach internal management interfaces, fixed in 1.22, no workarounds, EPSS unscored) · CVE-2026-19422 ManageEngine DDI Central (9.1, unauthenticated authentication bypass in Windows DNS/DHCP agent synchronization APIs — impersonate onboarded Windows servers, unauthorized DNS/DHCP modifications, fixed in build 6301, EPSS unscored) · CVE-2026-75869 ManageEngine DDI Central (8.8, authorization bypass + PowerShell command injection via crafted DNS suffix values in Windows DHCP — arbitrary commands on managed Windows DHCP servers, fixed in build 6301, EPSS unscored) · CVE-2026-75864 ManageEngine DDI Central (8.1, improper authorization — delete DNS zones outside assigned scope, fixed in build 6301, EPSS unscored) · CVE-2026-75867 ManageEngine DDI Central (8.1, authorization bypass — modify Windows DHCP filter-list configurations, fixed in build 6301, EPSS unscored) · CVE-2026-75868 ManageEngine DDI Central (8.1, authorization bypass — modify DHCP options on unauthorized subnets, fixed in build 6301, EPSS unscored) · CVE-2026-123512 Vikunja (8.4, sensitive tokens in emailed-link URL query strings leak to access logs — password-reset token replay to account takeover incl. admins, lag-gap catch — published Nov 8, NVD-enriched Nov 12, fixed in 2.7.1, EPSS 0.00266 / 18.68th percentile) · CVE-2026-127046 MISP Modules website (9.2, unauthenticated disclosure of external-tool API keys via /external_tools/list — impersonation of the instance and direct access to external analysis services, fix commit 61c2789 post-3.1.4, release unconfirmed, EPSS unscored) · CVE-2026-127036 ibi WebFOCUS (8.6, CRLF injection to OS command execution, TIBCO advisory Nov 12, fixed in 9.2.8+ / 9.3.8+, 9.1 upgrade to latest, EPSS unscored) · CVE-2026-13764 Masterstudy WordPress theme (8.8, Subscriber+ privilege escalation to Administrator, fixed in 4.8.152, EPSS unscored) · CVE-2026-15309 CourseCure Courses WordPress plugin (8.8, Subscriber+ privilege escalation to Administrator, fixed in 1.5.3, EPSS unscored) · CVE-2026-16135 VibeBP WordPress plugin (8.8, Subscriber+ privilege escalation to Administrator, fixed in 1.9.9.8.2, EPSS unscored) · CVE-2026-19421 ManageEngine DDI Central (8.8, PowerShell injection via TXT record values in Windows DNS operations, fixed in build 6301, EPSS unscored) · CVE-2026-126260 Fortinet FortiAnalyzer/FortiManager (9.0, pre-auth SSRF via OFTP TCP/514 — unauthenticated server-side requests, FG-IR-26-274, baseline miss from the Nov 10 Fortinet PSIRT batch, fixed in 8.0.1 / 7.6.8 / 7.4.12, EPSS unscored) · CVE-2026-83542 Apache OFBiz (9.8, now NVD-scored — was unscored; unauthenticated RCE via login-page widget injection, fixed in 24.09.08) · CVE-2026-28516 openDCIM (9.3, SQL injection in Config::UpdateParameter — arbitrary SQL execution, public exploit, newly VulnCheck KEV-listed and now flagged exploited — chain 28515 + 28516 + 28517 to unauthenticated RCE on default Docker installs, fixed by PR #1664, EPSS 0.0107 / 65.311th percentile) · CVE-2026-127016 MISP Modules website (9.2, missing authorization on external tool management endpoints — unauthenticated admin tool control incl. API keys and ingestion URLs, fix commit 28c27e3 post-3.1.4, EPSS unscored) · CVE-2026-76173 WhatsApp for Dolibarr (8.8, blind SQL injection in public webhook receiver, no fixed version stated, EPSS unscored) · CVE-2026-123807 Signal K Server (9.8, unauthenticated path traversal in the resources-provider v2 API — JWT secret disclosure, admin impersonation and RCE, fixed in signalk-server 2.34.0 / @signalk/resources-provider 1.5.3, EPSS 0.00536 / 45.54th percentile) · CVE-2026-110003 Azul Payara Server (9.3, admin REST interface auth bypass via X-GlassFish-authToken header — arbitrary administrative commands, fixed in 7.6.0 / 7.2026.11 / 6.44.0 / 5.93.0 / 4.1.2.191.61) · CVE-2026-90908 Azul Payara Server / Payara Micro (9.3, GenericAdminAuthenticator JMX/RMI spoofed client host — admin access bypass to RCE, fixed in 7.6.0 / 7.2026.11 / 6.44.0 / 5.93.0 / 4.1.2.191.61) · CVE-2026-12591 ManageEngine M365 Manager Plus (9.9, delegated-administration privilege escalation to remote code execution, fixed in build 4818) · CVE-2026-8333 Microchip TimePictra (9.4, stored XSS — stored script executes in another user’s browser, fixed in 12.0) · CVE-2026-12507 ManageEngine AssetExplorer/ServiceDesk Plus (9.1, authenticated RCE via crafted database queries in the Reports module, fixed in AssetExplorer 7860 / ServiceDesk Plus 15290 / MSP 15150 / SupportCenter Plus 15150) · CVE-2026-8331 Microchip TimePictra (8.8, unrestricted file upload to remote code execution, fixed in 12.0) · CVE-2026-8332 Microchip TimePictra (8.8, hard-coded root password in installation files, fixed in 12.0) · CVE-2026-124815 Clockinator Lite (10.0, unauthenticated SQL injection — delete any table, extract password hashes, fixed in 1.1.0) · CVE-2026-110959 Descope (9.8, unauthenticated account takeover — any token accepted, session for any account incl. admin, fixed in 1.2.0) · CVE-2026-107935 gvisor-tap-vsock (9.3, unauthenticated arbitrary file deletion on the host via /expose, fixed in 0.9.0, EPSS 0.00239 / 15.044th percentile) · CVE-2026-122003 Abilities Bridge (8.8, administrator account creation via CSRF, fixed in 1.4.2) · CVE-2026-124647 TI WooCommerce Wishlist (8.6, unauthenticated SQL injection, fixed in 2.0.7) · CVE-2026-101107 SoftBank Air Terminal 6 (8.6, OS command injection — arbitrary commands as root via the web console, corrected firmware auto-rolled out) · CVE-2026-76792 User Verification (8.1, unauthenticated account takeover via unthrottled OTP login, fixed in 2.0.49) · CVE-2026-123092 WP Remote Users Sync (7.5, privilege escalation to administrator via ‘meta’ sync action, fixed in 2.3.0) · CVE-2026-124814 Ultimate Addons for Elementor Forms (9.8, unauthenticated arbitrary file upload to RCE, fixed in 1.0.8) · CVE-2026-76954 Synology DSM (9.8, unauthenticated Auth API SQL injection to arbitrary file read/write, Synology SA-26:19 Critical, fixed in DSM 7.2.1-69057-13 / 7.2.2-72806-10 / 7.3.2-86009-5 / 7.4.1-90080-1 — one build newer than the CVE-2026-13684 fixes) · CVE-2026-85101 Synology DSM rsync (8.6, unauthenticated authentication bypass to arbitrary file write, SA-26:19, same four fixed builds) · CVE-2026-13672 Synology DSM SSOAuth (8.8, authorization bypass through user-controlled key, SA-26:18, fixed in DSM 7.3.2-86009-5 / 7.4.1-90080-1) · CVE-2026-18792 Synology DSM Sharing API (8.8, path traversal to arbitrary file read/write, SA-26:18, same fixes) · CVE-2026-74857 Synology DSM Auth API (8.8, missing critical step in authentication, SA-26:18, same fixes) · CVE-2026-18596 Synology DSM OTP (8.1, authentication bypass via alternate path, SA-26:18, same fixes) · CVE-2026-19048 Synology DSM thumb (8.1, improper link resolution to arbitrary file write, SA-26:18, same fixes) · CVE-2026-81584 Synology DSM User API (8.1, SQL injection via compromised LDAP/AD server, SA-26:18, same fixes) · CVE-2026-111433 openEuler iSulad (8.6, symlink following copies sensitive host directories into a container-readable volume, through 2.1.6, fix commit only) · CVE-2026-117687 Movable Type (7.3, Dynamic Publishing PHP code execution, fixed in 8.8.7 / 8.0.14) · CVE-2026-75785 Synology DSM VPN API (7.2, OS command injection, administrator privileges required, SA-26:18, fixed in DSM 7.3.2-86009-5 / 7.4.1-90080-1) · CVE-2026-72898 Metabase (10.0, unauthenticated SQL injection via /reset_password to administrator access, CISA KEV-listed Aug 11, weaponized public PoC “MetaPwn”, EPSS 0.98208 / 99.914th percentile, fixed in v58.24 / v59.21 / v60.17 / v61.11 / v62.9 / v63.5) · CVE-2026-72899 Metabase (10.0, unauthenticated SQL injection via publicly shared card/dashboard field-filter parameter, fixed in v58.24 / v59.21 / v60.17 / v61.11 / v62.9 / v63.5) · CVE-2026-126795 ToolJet (7.3, onboarding signup missing authentication — takeover of pending invited accounts incl. admin, public exploit disclosed, fixed in 3.21.94-beta) · CVE-2026-126785 TR-VISION HOME (9.3, WFanManager.sys driver IOCTL local privilege escalation, NO fix — vendor unresponsive) · CVE-2026-126673 Data::Dump::Streamer Perl (code injection via unescaped Regexp patterns, CWE-94, fixed in 3.00, no CVSS yet) · CVE-2026-126259 FortiOS (9.8, missing authentication — unauthenticated command execution as super admin via crafted HA packets, fixed in 8.0.1 / 7.6.8 / 7.4.13 / 7.2.14) · CVE-2026-126170 FortiAnalyzer/FortiManager (9.8, improper encoding/escaping, unauthenticated RCE, fixed in 7.6.8 / 7.4.12 / 7.2.13) · CVE-2026-126262 FortiAnalyzer/FortiManager (9.8, SQL injection to unauthenticated RCE via the OFTP port, fixed in 7.6.8 / 7.4.12 / 7.2.13) · CVE-2026-126263 FortiMail (9.8, SQL injection to RCE, fixed in 8.0.2 / 7.6.7 / 7.4.7) · CVE-2026-67449 Portabase (9.8, TUS-upload path traversal overwrites the AES-256-GCM master key, fixed in 1.21.2) · CVE-2026-126254 FortiOS (9.6, iBGP numeric truncation — malformed attributes to all connected routers, fixed in 8.0.2 / 7.6.8 / 7.4.13 / 7.2.14) · CVE-2026-126797 NextScan ns-admin (9.8, auth bypass via hardcoded JWT signing key to super administrator, no fix stated) · CVE-2026-126812 blueprintUE (9.8, MariaDB root empty password on published port 3306, fixed in 4.3.7) · CVE-2026-112174 Iperius Backup (9.3, local privesc to SYSTEM/Administrator, FIRST PUBLIC PoC published Nov 11, fixed in 8.8.9) · CVE-2026-54121 Certighost — AD CS (8.8, low-privileged domain user impersonates a Domain Controller, EXPLOITED IN THE WILD per Kaspersky’s Citrus ransomware report, VulnCheck KEV Nov 11, public PoC, fixed in July 14, 2026 Microsoft updates) · CVE-2026-126815 Lagarto Chivato (8.1, pre-account hijacking via planted password, fixed in 0.4.4) · CVE-2026-126768 OpsTree REMS (9.8, unauthenticated auth bypass to SuperUser, no fix stated) · CVE-2026-126769 OpsTree REMS (8.7, missing authentication exposes stored database credentials, no fix stated) · CVE-2026-115252 Confection WordPress Cable (CVSS 10.0, unauthenticated RCE, weaponized public PoC, NO known fix — the PoC repo’s “fixed in 0.4.8” claim is false) · CVE-2026-121529 FortiClient (9.6, CORS RCE, public PoC, fixed in 7.4.8 / 7.2.15) · CVE-2026-19803 Printcart (9.8, unauthenticated file-upload RCE, public PoC, fixed in 2.13.3) · CVE-2026-68982 Apache Airflow CeleryExecutor (broker-write RCE, public PoC, fixed in 3.4.0) · CVE-2026-108097 Drupal core Field UI RCE (Drupal Critical 19/25, CVSS 8.1, unauthenticated exploit path, public PoC, in the wild per VulnCheck KEV Nov 11, fixed in 10.6.19 / 11.3.19 / 11.4.10) · CVE-2026-102785 YOOtheme Pro (Joomla extension, CVSS 10.0, unauthenticated RCE, in the wild per Unit 42, fixed in 5.0.53) · CVE-2026-109618 / 109619 php2shell (F5 BIG-IP, 9.8, in the wild) · CVE-2026-110457 Collabora (exploited Oct 14, CISA KEV Oct 23) · CVE-2026-94127 F5 APM OAuth heap overflow.</p></noscript>
     </div>
 
@@ -430,7 +430,7 @@ footer.site .wrap{border-top:1px solid var(--line);padding-top:18px}
   </div>
 
   <section class="stats" aria-label="Feed summary">
-    <div class="stat"><b>6,063</b><span>CVEs tracked</span></div>
+    <div class="stat"><b>6,094</b><span>CVEs tracked</span></div>
     <div class="stat"><b>10.0</b><span>Top CVSS — YOOtheme Pro</span></div>
     <div class="stat"><b>WILD</b><span>Exploited now flagged</span></div>
     <div class="stat"><b>DEC 2</b><span>Last updated — hourly scans</span></div>
@@ -448,11 +448,11 @@ footer.site .wrap{border-top:1px solid var(--line);padding-top:18px}
       </div>
     </div>
     <div class="search-row">
-      <label for="cveSearch">Search all 6,063 CVEs</label>
+      <label for="cveSearch">Search all 6,094 CVEs</label>
       <div class="search-box">
         <input id="cveSearch" type="search" placeholder="Try: Drupal, CVE-2026-108097, YOOtheme, WatchGuard, nest-admin, php2shell, GitLab, F5…" autocomplete="off">
       </div>
-      <div class="search-meta" id="searchMeta" aria-live="polite">Showing 6 highlighted drops · Ones to Watch and all 6,063 CVEs in the grouped index below are searchable too.</div>
+      <div class="search-meta" id="searchMeta" aria-live="polite">Showing 6 highlighted drops · Ones to Watch and all 6,094 CVEs in the grouped index below are searchable too.</div>
     </div>
     <div class="grid" id="grid">
       <article class="card" data-tags="wild rce">
@@ -512,12 +512,12 @@ footer.site .wrap{border-top:1px solid var(--line);padding-top:18px}
 
   <section id="fullIndex">
     <div class="section-head">
-      <div><h2>Full index — all 6,063 CVEs</h2><p>Every entry from the Dec 2 scan, grouped by status — pick a group, 24 per page. The search above filters every group by CVE ID, vendor / product, title, and status text. Tap any card for fixed versions, exploitation status, the full status note, and the source.</p></div>
+      <div><h2>Full index — all 6,094 CVEs</h2><p>Every entry from the Dec 2 scan, grouped by status — pick a group, 24 per page. The search above filters every group by CVE ID, vendor / product, title, and status text. Tap any card for fixed versions, exploitation status, the full status note, and the source.</p></div>
     </div>
     <div class="tier-tabs" id="tierTabs" role="group" aria-label="Browse CVEs by status group"></div>
     <div class="tier-tabs score-tabs" id="scoreTabs" role="group" aria-label="Filter CVEs by CVSS score tier"></div>
     <p class="group-note">Groups run highest urgency first — exploited beats KEV-listed, KEV-listed beats public PoC. The CISA KEV-LISTED group lists every KEV entry, including ones also flagged exploited, so its count overlaps IN THE WILD.</p>
-    <div class="search-meta" id="indexMeta" aria-live="polite">6,063 entries · pick a group above. Tap any card for the full record.</div>
+    <div class="search-meta" id="indexMeta" aria-live="polite">6,094 entries · pick a group above. Tap any card for the full record.</div>
     <div class="grid" id="indexGrid"></div>
     <p id="indexEmpty" style="display:none;color:var(--muted);font-family:'JetBrains Mono',monospace;font-size:13px;margin-top:14px">No CVEs in this group match. Try a different CVE ID, vendor, or keyword — or clear the search above.</p>
     <div class="pager" id="indexPager">
@@ -546,7 +546,7 @@ footer.site .wrap{border-top:1px solid var(--line);padding-top:18px}
     <a class="backlink" href="#feed">← BACK TO THE FEED</a>
     <h1>Where every listing <em>comes from</em></h1>
     <p class="lede">No CVE lands on comfypwn.com from a single feed. Each listing is assembled from the public records, exploitation catalogs, vendor advisories, and telemetry below — <strong>every source name links to its official site</strong>, and every card on the feed links back to the record it came from.</p>
-    <p class="updated">Last updated 11:30 AM ET — 6,063 CVEs tracked (330 exploited in the wild, 129 CISA KEV-listed, 647 with public PoC). Next scan: hourly — only material changes alert.</p>
+    <p class="updated">Last updated Dec 2, 2026 12:30 PM ET — 6,094 CVEs tracked (10.0: 211, 9.0–9.9: 1,936, 8.0–8.9: 3,379, below 8.0: 554, unscored: 14; exploited 330, CISA KEV-listed 129, public PoC 649). Next scan: hourly — only material changes alert.</p>
 
 
 
@@ -557,8 +557,8 @@ document.getElementById("tickerTrack").innerHTML=html+html;
 </script>
 <script id="cveData" type="application/json">
 {
- "generated": "2026-12-02T16:40:42Z",
- "last_check": "2026-12-02T16:40:42Z",
+ "generated": "2026-12-02T17:45:06Z",
+ "last_check": "2026-12-02T17:45:06Z",
  "items": [
   {
    "id": "CVE-2026-138090",
@@ -3817,6 +3817,38 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "epss": 0.21393,
    "epss_percentile": 0.97662,
    "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-23550"
+  },
+  {
+   "id": "CVE-2026-138716",
+   "title": "WatchGuard Endpoint Security POP3 parser stack buffer overflow -> arbitrary code execution (fixed 8.00.26.00013)",
+   "product": "WatchGuard Endpoint Security",
+   "score": 10.0,
+   "cvss": "10.0 (CVSS v4.0)",
+   "fixed": "8.00.26.00013",
+   "published": "2026-12-02T17:17:27.237 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(2)): newly published in window (NVD 2026-12-02T17:17:27Z). A stack-based buffer overflow vulnerability in the POP3 protocol parser used by WatchGuard Endpoint Security allows a remote, unauthenticated attacker to execute arbitrary code or crash the kernel driver by sending a specially crafted POP3 RETR command. CVSS v4.0 10.0. Fixed 8.00.26.00013 (WatchGuard PSIRT). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://psirt.watchguard.com/CVE-2026-138716"
+  },
+  {
+   "id": "CVE-2026-138718",
+   "title": "WatchGuard Endpoint Security POP3 proxy inspection stack buffer overflow -> kernel-mode code execution (fixed 8.00.26.00013)",
+   "product": "WatchGuard Endpoint Security",
+   "score": 10.0,
+   "cvss": "10.0 (CVSS v4.0)",
+   "fixed": "8.00.26.00013",
+   "published": "2026-12-02T17:17:27.530 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(2)): newly published in window (NVD 2026-12-02T17:17:27Z). A stack-based buffer overflow vulnerability in the POP3 proxy inspection driver in WatchGuard Endpoint Security allows a remote attacker able to influence a monitored POP3 session to corrupt kernel worker-thread stack memory by sending a POP3 TOP command with overly long arguments. Successful exploitation could crash the system or potentially lead to arbitrary code execution in kernel mode. CVSS v4.0 10.0. Fixed 8.00.26.00013 (WatchGuard PSIRT). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://psirt.watchguard.com/CVE-2026-138718"
   },
   {
    "id": "CVE-2023-25915",
@@ -18340,6 +18372,38 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "source": "https://github.com/WGDashboard/WGDashboard/security/advisories/GHSA-rrf5-q4fp-qvgm"
   },
   {
+   "id": "CVE-2026-131965",
+   "title": "ActivityPub WordPress plugin unauthenticated arbitrary file upload via remote media cache (CWE-434) - PHP files in uploads retrievable, RCE on servers executing PHP from uploads",
+   "product": "ActivityPub WordPress plugin 8.0.0-9.4.3",
+   "score": 9.8,
+   "cvss": "9.8 (CVSS v3.1)",
+   "fixed": "9.4.4",
+   "published": "2026-12-02T06:17:25Z (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 01:30 EST hourly, material 4(a), scope (2)): newly published in window (NVD 2026-12-02T06:17:25Z). The ActivityPub plugin does not properly validate the remote media it caches when displaying comments, allowing unauthenticated users to get PHP files stored in the uploads directory, which could lead to RCE on servers executing PHP files from there (CWE-434 Unrestricted Upload of File with Dangerous Type). WPScan titles it 'Unauthenticated Arbitrary File Upload via Remote Media Cache' (verified, researcher vizz77, publicly published 2026-11-30). Affected 8.0.0-9.4.3; fixed 9.4.4. No CVSS yet (NVD/CVE.org unscored as of this run); EPSS unscored (null, FIRST). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV (catalog 2026.11.30, 1,810 entries); VulnCheck KEV single lookup 0 documents. RCE is conditional on the server executing PHP from the uploads directory. UPDATE (2026-12-02 12:30 EST hourly): NVD scored the CVE 9.8 (CVSS v3.1) in the lastMod re-ingest (2026-12-02T17:17:22Z).",
+   "epss": 0.00225,
+   "epss_percentile": 0.14081,
+   "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-131965"
+  },
+  {
+   "id": "CVE-2026-137330",
+   "title": "vBulletin2Shell - unauthenticated PHP object injection RCE via BBCode attachment settings (fixed 6.2.2/6.2.3/6.2.4 Patch Level 1) - PUBLIC PoC",
+   "product": "vBulletin",
+   "score": 9.8,
+   "cvss": "9.8 (CVSS v3.1) / 9.3 (CVSS v4.0)",
+   "fixed": "6.2.2 Patch Level 1 / 6.2.3 Patch Level 1 / 6.2.4 Patch Level 1",
+   "published": "2026-12-02T17:17:25.510 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": true,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(2)): newly published in window (NVD 2026-12-02T17:17:25Z). vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a PHP object injection vulnerability in BBCode attachment settings parsed via the contententry_editor render endpoint. Unauthenticated attackers can send an [ATTACH=CONFIG] tag with a serialized object chain passed to unserialize() to call arbitrary PHP functions and execute operating system commands. CVSS v3.1 9.8 / v4.0 9.3. Fixed 6.2.2 Patch Level 1 / 6.2.3 Patch Level 1 / 6.2.4 Patch Level 1 (vendor security patch, Nov 19). Corroborated NVD + CVE.org. PUBLIC PoC: researcher Duarte Santos published a working one-request PoC (vbulletin2shell.com; duartecsantos.github.io/posts/vbulletin2shell/) - a curl one-liner running arbitrary commands as the web-server user, plus a referenced vbulletin2shell.py script. EPSS unscored (null, FIRST, brand new). No confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://duartecsantos.github.io/posts/vbulletin2shell/"
+  },
+  {
    "id": "CVE-2025-12543",
    "title": "Undertow Host header validation failure \u2014 cache poisoning, internal scans, session hijack",
    "product": "Undertow (WildFly / JBoss EAP)",
@@ -21037,6 +21101,70 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "epss": 0.01226,
    "epss_percentile": 0.69716,
    "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-113880"
+  },
+  {
+   "id": "CVE-2026-138715",
+   "title": "WatchGuard Endpoint Security POP3 parser use-after-free -> kernel memory corruption / potential code execution (fixed 8.00.26.00013)",
+   "product": "WatchGuard Endpoint Security",
+   "score": 9.5,
+   "cvss": "9.5 (CVSS v4.0)",
+   "fixed": "8.00.26.00013",
+   "published": "2026-12-02T17:17:27.003 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(2)): newly published in window (NVD 2026-12-02T17:17:27Z). A use-after-free vulnerability in WatchGuard Endpoint Security's POP3 traffic parser allows a remote, unauthenticated attacker to corrupt kernel memory and potentially execute arbitrary code by sending a POP3 command over a monitored connection and immediately closing it, causing the session object to be freed while a parsing worker thread still holds and uses a reference to it. CVSS v4.0 9.5. Fixed 8.00.26.00013 (WatchGuard PSIRT). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://psirt.watchguard.com/CVE-2026-138715"
+  },
+  {
+   "id": "CVE-2026-138717",
+   "title": "WatchGuard Endpoint Security POP3 inspection stack buffer overflow -> kernel-mode code execution (fixed 8.00.26.00013)",
+   "product": "WatchGuard Endpoint Security",
+   "score": 9.5,
+   "cvss": "9.5 (CVSS v4.0)",
+   "fixed": "8.00.26.00013",
+   "published": "2026-12-02T17:17:27.380 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(2)): newly published in window (NVD 2026-12-02T17:17:27Z). A stack-based buffer overflow vulnerability in WatchGuard Endpoint Security's POP3 traffic inspection allows a remote, unauthenticated attacker controlling the POP3 server side of a monitored session to corrupt kernel memory by returning an oversized status response, potentially leading to kernel-mode code execution or a system crash. CVSS v4.0 9.5. Fixed 8.00.26.00013 (WatchGuard PSIRT). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://psirt.watchguard.com/CVE-2026-138717"
+  },
+  {
+   "id": "CVE-2026-138720",
+   "title": "WatchGuard Endpoint Security kernel-mode UNC path conversion integer overflow -> kernel pool overflow / potential code execution (fixed 8.00.26.00013)",
+   "product": "WatchGuard Endpoint Security",
+   "score": 9.5,
+   "cvss": "9.5 (CVSS v4.0)",
+   "fixed": "8.00.26.00013",
+   "published": "2026-12-02T17:17:27.840 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(2)): newly published in window (NVD 2026-12-02T17:17:27Z). An integer overflow vulnerability in WatchGuard Endpoint Security's kernel-mode UNC path conversion allows an attacker to trigger a kernel memory pool overflow by supplying a specially crafted UNC-format path whose length approaches the maximum allowed value, potentially resulting in a system crash or arbitrary code execution. CVSS v4.0 9.5. Fixed 8.00.26.00013 (WatchGuard PSIRT). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://psirt.watchguard.com/CVE-2026-138720"
+  },
+  {
+   "id": "CVE-2026-138721",
+   "title": "WatchGuard Endpoint Security rules translation use-after-free -> memory corruption (fixed 8.00.26.00013)",
+   "product": "WatchGuard Endpoint Security",
+   "score": 9.5,
+   "cvss": "9.5 (CVSS v4.0)",
+   "fixed": "8.00.26.00013",
+   "published": "2026-12-02T17:17:28.007 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)): newly published in window (NVD 2026-12-02T17:17:28Z). A use-after-free vulnerability exists in WatchGuard Endpoint Security's rules translation component, where a cached reference to the current output expression is used after the object it points to has already been released. A remote, unauthenticated attacker able to supply or influence rule content processed by the translator could trigger an invalid memory access, resulting in a crash or potential further memory corruption. CVSS v4.0 9.5. Fixed 8.00.26.00013 (WatchGuard PSIRT). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://psirt.watchguard.com/CVE-2026-138721"
   },
   {
    "id": "CVE-2025-11969",
@@ -25884,6 +26012,22 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-109758"
   },
   {
+   "id": "CVE-2026-138723",
+   "title": "WatchGuard Endpoint Security policy translation improper initialization -> cross-request policy corruption (fixed 8.00.26.00013)",
+   "product": "WatchGuard Endpoint Security",
+   "score": 9.3,
+   "cvss": "9.3 (CVSS v4.0)",
+   "fixed": "8.00.26.00013",
+   "published": "2026-12-02T17:17:28.427 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)): newly published in window (NVD 2026-12-02T17:17:28Z). An improper initialization vulnerability in WatchGuard Endpoint Security's policy translation component allows an attacker able to submit a policy for translation to corrupt the string values (such as group names, hostnames, URLs, or match patterns) of a subsequently compiled policy belonging to another translation request. Because the affected process retains leftover state from a prior translation that failed partway through, a later, unrelated translation can silently inherit stale data, resulting in a compiled policy whose contents do not match what was submitted, with no error or warning raised. CVSS v4.0 9.3. Fixed 8.00.26.00013 (WatchGuard PSIRT). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://psirt.watchguard.com/CVE-2026-138723"
+  },
+  {
    "id": "CVE-2016-20105",
    "title": "Lucee Server insecure default configuration -> unauthenticated admin password set",
    "product": "Lucee Server",
@@ -28110,6 +28254,54 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "epss": null,
    "epss_percentile": null,
    "source": "https://github.com/docker/mcp-gateway/security/advisories/GHSA-g879-4j4f-6vj7"
+  },
+  {
+   "id": "CVE-2026-138722",
+   "title": "WatchGuard Endpoint Security rule translation error handling -> OOB memory access, silently corrupted security rules (fixed 8.00.26.00013)",
+   "product": "WatchGuard Endpoint Security",
+   "score": 9.2,
+   "cvss": "9.2 (CVSS v4.0)",
+   "fixed": "8.00.26.00013",
+   "published": "2026-12-02T17:17:28.253 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)): newly published in window (NVD 2026-12-02T17:17:28Z). An improper error handling vulnerability in WatchGuard Endpoint Security's rule translation component allows an attacker who can supply malformed rule or policy content to cause the scanner to suppress a fatal parsing error and continue execution in an undefined buffer state. This can result in out-of-bounds memory access, process crashes, or silently corrupted rule translations. CVSS v4.0 9.2. Fixed 8.00.26.00013 (WatchGuard PSIRT). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://psirt.watchguard.com/CVE-2026-138722"
+  },
+  {
+   "id": "CVE-2026-142243",
+   "title": "webhookd path traversal in ResolveScript() -> execute programs outside hook scripts directory (fixed 1.22.1)",
+   "product": "webhookd 1.21.0-1.22.0",
+   "score": 9.2,
+   "cvss": "9.2 (CVSS v4.0)",
+   "fixed": "1.22.1",
+   "published": "2026-12-02T17:17:48.433 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(2)): newly published in window (NVD 2026-12-02T17:17:48Z). Ncarlier webhookd from 1.21.0 before 1.22.1 contains a path traversal vulnerability in ResolveScript() that allows remote attackers to execute programs outside the hook scripts directory by bypassing a strings.HasPrefix containment check. Attackers who satisfy configured hook authentication can send an encoded ../ path targeting a sibling directory sharing the scripts prefix, running executables with the request body as input as the webhookd user. CVSS v4.0 9.2 (v3.1 8.1). Fixed 1.22.1 (GHSA-9g3f-ppc3-jx8p). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://github.com/ncarlier/webhookd/security/advisories/GHSA-9g3f-ppc3-jx8p"
+  },
+  {
+   "id": "CVE-2026-142319",
+   "title": "Palmr missing authentication on auth-provider routes -> admin takeover via rogue OIDC provider (fixed commit 6d785dc)",
+   "product": "Palmr through 3.3.2-beta",
+   "score": 9.2,
+   "cvss": "9.2 (CVSS v4.0)",
+   "fixed": "commit 6d785dc2b2d13ea41e74ffab6688571f34580b3c (no release version stated)",
+   "published": "2026-12-02T17:18:02.593 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(3)): newly published in window (NVD 2026-12-02T17:18:02Z). Palmr through 3.3.2-beta contains a missing authentication vulnerability in the adminPreValidation hook that allows unauthenticated attackers to manage auth providers when one user exists. Attackers can create an OIDC provider with attacker-controlled endpoints returning the administrator's email to obtain an admin session and access stored files and settings. CVSS v4.0 9.2 (v3.1 8.1). Fixed in commit 6d785dc (no release version stated). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://github.com/kyantech/Palmr/commit/6d785dc2b2d13ea41e74ffab6688571f34580b3c"
   },
   {
    "id": "CVE-2019-17382",
@@ -32542,8 +32734,8 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "published": "2026-11-30T18:18:38.170 (NVD)",
    "exploited": false,
    "kev": false,
-   "poc": false,
-   "status": "ADDED (2026-11-30 13:30 EST hourly, material 4(a)): newly published in window (NVD 2026-11-30T18:18:38Z). The /api/auth/nginx endpoint trusts a client-supplied X-Original-URL header when selecting application access controls in Nginx or Nginx Proxy Manager configurations that do not overwrite or remove that header; an unauthenticated attacker can reference another application's public path to bypass authentication, and a restricted authenticated user can reference an authorized application to bypass application-specific restrictions. CVSS 9.1 (GitHub GHSA-vx8c-f5hh-c8pf). Affected 5.0.5-<5.2.0; fixed 5.2.0. EPSS unscored (null). No confirmed in-the-wild exploitation; not in CISA KEV; VulnCheck KEV negative (single-CVE lookup 0 documents). Scope (1)+(3).",
+   "poc": true,
+   "status": "ADDED (2026-11-30 13:30 EST hourly, material 4(a)): newly published in window (NVD 2026-11-30T18:18:38Z). The /api/auth/nginx endpoint trusts a client-supplied X-Original-URL header when selecting application access controls in Nginx or Nginx Proxy Manager configurations that do not overwrite or remove that header; an unauthenticated attacker can reference another application's public path to bypass authentication, and a restricted authenticated user can reference an authorized application to bypass application-specific restrictions. CVSS 9.1 (GitHub GHSA-vx8c-f5hh-c8pf). Affected 5.0.5-<5.2.0; fixed 5.2.0. EPSS unscored (null). No confirmed in-the-wild exploitation; not in CISA KEV; VulnCheck KEV negative (single-CVE lookup 0 documents). Scope (1)+(3). UPDATE (2026-12-02 12:30 EST hourly, material 4(c)): first public PoC published - Sploitus listing Dec 2 15:58:24Z. poc False -> True.",
    "epss": 0.00824,
    "epss_percentile": 0.58524,
    "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-137182"
@@ -32883,6 +33075,70 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "epss": null,
    "epss_percentile": null,
    "source": "https://github.com/tastyigniter/TastyIgniter/security/advisories/GHSA-rxg2-q8m5-6fgq"
+  },
+  {
+   "id": "CVE-2026-142239",
+   "title": "SimpleSAMLphp SAML2 signature verification bypass via public test key -> forge SAML requests as trusted peers (fixed 5.0.14/6.1.11/6.2.9/6.3.5/7.0.0-rc6)",
+   "product": "SimpleSAMLphp SAML2 library",
+   "score": 9.1,
+   "cvss": "9.1 (CVSS v4.0)",
+   "fixed": "5.0.14 / 6.1.11 / 6.2.9 / 6.3.5 / 7.0.0-rc6",
+   "published": "2026-12-02T17:17:47.700 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(3)): newly published in window (NVD 2026-12-02T17:17:47Z). SimpleSAMLphp SAML2 library before 5.0.14, 6.1.11, 6.2.9, 6.3.5, and 7.0.0-rc6 contains a signature verification bypass in HTTPRedirect::receive(), which checks signatures against a public test key. Remote unauthenticated attackers can sign SAMLRequest or SAMLResponse query strings with the publicly distributed private key to forge LogoutRequests or AuthnRequests attributed to trusted peers. CVSS v4.0 9.1 (v3.1 7.4). Fixed 5.0.14 / 6.1.11 / 6.2.9 / 6.3.5 / 7.0.0-rc6 (GHSA-h8fv-vm7c-r6fh). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://github.com/simplesamlphp/saml2/security/advisories/GHSA-h8fv-vm7c-r6fh"
+  },
+  {
+   "id": "CVE-2026-142245",
+   "title": "kin-openapi authentication bypass via percent-encoded request paths (fixed version unconfirmed)",
+   "product": "kin-openapi through 0.153.0",
+   "score": 9.1,
+   "cvss": "9.1 (CVSS v4.0)",
+   "fixed": "unconfirmed - no fixed release stated in the CNA record",
+   "published": "2026-12-02T17:17:48.740 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(3)): newly published in window (NVD 2026-12-02T17:17:48Z). kin-openapi through 0.153.0 contains an authentication bypass vulnerability that allows unauthenticated attackers to skip security requirements by sending percent-encoded request paths, due to an incomplete fix for CVE-2026-100351. Attackers can use encoded separators via Servers.MatchURL, requests through Validator.Middleware, or other encoded characters so validation matches a public operation while the router serves a protected handler without calling AuthenticationFunc. CVSS v4.0 9.1 (v3.1 7.4). Fixed version NOT stated in the CNA record (VulnCheck advisory). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://www.vulncheck.com/advisories/kin-openapi-through-0.153.0-security-requirement-bypass-via-encoded-request-paths"
+  },
+  {
+   "id": "CVE-2026-142254",
+   "title": "LimeSurvey expired password-reset / invitation keys reusable -> account takeover (fixed version unconfirmed)",
+   "product": "LimeSurvey through 7.12.1+261125",
+   "score": 9.1,
+   "cvss": "9.1 (CVSS v4.0)",
+   "fixed": "unconfirmed - no fixed release stated in the CNA record",
+   "published": "2026-12-02T17:17:52.033 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(3)): newly published in window (NVD 2026-12-02T17:17:52Z). LimeSurvey through 7.12.1+261125 contains an improper expiration check in Authentication::newPassword() that allows unauthenticated attackers to reuse expired password reset or invitation keys. Attackers holding an old unused key from a reset or invitation email can submit it during recurring monthly windows when DateTime::diff ignores months and years, setting a new password to take over the account. CVSS v4.0 9.1 (v3.1 7.4). Fixed version NOT stated in the CNA record (VulnCheck advisory). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://www.vulncheck.com/advisories/limesurvey-through-7.12.1-261125-expired-reset-key-acceptance-via-newpassword"
+  },
+  {
+   "id": "CVE-2026-142327",
+   "title": "Artalk admin account takeover via social login with unverified emails + /auth/merge (fixed version unconfirmed)",
+   "product": "Artalk through 2.10.1",
+   "score": 9.1,
+   "cvss": "9.1 (CVSS v4.0)",
+   "fixed": "unconfirmed - no fixed release stated in the CNA record",
+   "published": "2026-12-02T17:18:03.867 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(3)): newly published in window (NVD 2026-12-02T17:18:03Z). Artalk through 2.10.1 contains an authentication bypass vulnerability that allows remote attackers to take over administrator accounts by social login with unverified emails. Attackers can register a provider account with the administrator's email, sign in via OAuth callback, then call /api/v2/auth/merge to inherit administrator rights. CVSS v4.0 9.1 (v3.1 7.4). Fixed version NOT stated in the CNA record (VulnCheck advisory). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://www.vulncheck.com/advisories/artalk-through-2.10.1-admin-account-takeover-via-social-login-and-auth-merge"
   },
   {
    "id": "CVE-2025-12548",
@@ -33888,6 +34144,22 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "epss": 0.00377,
    "epss_percentile": 0.33753,
    "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-16011"
+  },
+  {
+   "id": "CVE-2026-142200",
+   "title": "next-video unauthenticated SSRF via /api/video handler -> internal services / cloud metadata (fixed version unconfirmed)",
+   "product": "next-video through 2.8.3",
+   "score": 8.9,
+   "cvss": "8.9 (CVSS v4.0)",
+   "fixed": "unconfirmed - no fixed release stated in the CNA record",
+   "published": "2026-12-02T17:17:41.573 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)): newly published in window (NVD 2026-12-02T17:17:41Z). next-video through 2.8.3 contains a server-side request forgery vulnerability that allows unauthenticated attackers to make the server fetch arbitrary URLs by submitting a url value to the /api/video handler. With Amazon S3, Backblaze B2, Cloudflare R2 or Vercel Blob providers, attackers can reach internal services or cloud metadata endpoints and read responses from publicly readable bucket objects. CVSS v4.0 8.9 (v3.1 6.8). Fixed version NOT stated in the CNA record (VulnCheck advisory). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://www.vulncheck.com/advisories/next-video-through-2.8.3-unauthenticated-ssrf-via-api-video-handler"
   },
   {
    "id": "CVE-2012-20008",
@@ -55376,6 +55648,38 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "source": "https://www.oracle.com/security-alerts/cpuoct2026.html"
   },
   {
+   "id": "CVE-2026-142181",
+   "title": "Dgraph Zero admin token disclosure via debug endpoints -> cluster reconfiguration (fixed version unconfirmed)",
+   "product": "Dgraph 25.4.0-25.5.1",
+   "score": 8.8,
+   "cvss": "8.8 (CVSS v4.0)",
+   "fixed": "unconfirmed - no fixed release stated in the CNA record",
+   "published": "2026-12-02T17:17:38.643 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(3)): newly published in window (NVD 2026-12-02T17:17:38Z). Dgraph 25.4.0 through 25.5.1 contains an information disclosure vulnerability that allows unauthenticated remote attackers to read the Zero admin token by querying unsanitized /debug/pprof/cmdline and /debug/vars handlers. Attackers can extract the --security token from the exposed command line and call protected endpoints such as /removeNode, /moveTablet, /assign, and /state to disrupt or reconfigure the cluster. CVSS v4.0 8.8 (v3.1 8.6). Fixed version NOT stated in the CNA record (VulnCheck advisory). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://www.vulncheck.com/advisories/dgraph-25.4.0-through-25.5.1-zero-admin-token-disclosure-via-debug-endpoints"
+  },
+  {
+   "id": "CVE-2026-142278",
+   "title": "Papermerge Core privilege escalation via API token scopes -> superuser (fixed version unconfirmed)",
+   "product": "Papermerge Core 3.6.0a5-3.6.0a16",
+   "score": 8.8,
+   "cvss": "8.8 (CVSS v3.1) / 8.7 (CVSS v4.0)",
+   "fixed": "unconfirmed - no fixed release stated in the CNA record",
+   "published": "2026-12-02T17:17:55.873 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(3)): newly published in window (NVD 2026-12-02T17:17:55Z). Papermerge Core 3.6.0a5 through 3.6.0a16 contains a privilege escalation vulnerability that allows authenticated users to obtain superuser rights by minting API tokens with unrestricted scopes. Attackers can create a token via POST /tokens carrying user.update, then call PATCH /users/{id} setting is_superuser to gain administrative control over all documents. CVSS v3.1 8.8 / v4.0 8.7. Fixed version NOT stated in the CNA record (VulnCheck advisory). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://www.vulncheck.com/advisories/papermerge-core-3.6-0a5-through-3.6-0a16-privilege-escalation-via-api-token-scopes"
+  },
+  {
    "id": "CVE-2010-20125",
    "title": "DedeCMS file inclusion in plus/carbuyaction.php -> local file disclosure (old CVE, newly published)",
    "product": "DedeCMS before 5.7",
@@ -60946,6 +61250,70 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-136351"
   },
   {
+   "id": "CVE-2026-137328",
+   "title": "vBulletin unauthenticated private-message disclosure via missing authorization (fixed 6.2.2/6.2.3/6.2.4 Patch Level 1)",
+   "product": "vBulletin",
+   "score": 8.7,
+   "cvss": "8.7 (CVSS v4.0)",
+   "fixed": "6.2.2 Patch Level 1 / 6.2.3 Patch Level 1 / 6.2.4 Patch Level 1",
+   "published": "2026-12-02T17:17:24.223 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)): newly published in window (NVD 2026-12-02T17:17:24Z). vBulletin before 6.2.2 Patch Level 1, 6.2.3 Patch Level 1 and 6.2.4 Patch Level 1 contains a missing authorization vulnerability that allows unauthenticated guests to read private messages via AJAX API paths lacking sentto checks; attackers can use the guest security token to read messages by node id or bypass the json2criteria filter with a channel value suffixed by a letter, exposing every private conversation including bodies, recipients, and attachment metadata. CVSS v4.0 8.7 (v3.1 7.5). Fixed 6.2.2 Patch Level 1 / 6.2.3 Patch Level 1 / 6.2.4 Patch Level 1 (vendor security patch, Nov 19). Corroborated NVD + CVE.org. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://forum.vbulletin.com/forum/vbulletin-announcements/vbulletin-announcements_aa/4513670-security-patch-released-for-self-hosted-vbulletin-6-2-4-6-2-3-and-6-2-2"
+  },
+  {
+   "id": "CVE-2026-138724",
+   "title": "WatchGuard Endpoint Security update component missing authorization -> local low-priv user runs arbitrary executables as SYSTEM (fixed 8.00.26.00013)",
+   "product": "WatchGuard Endpoint Security",
+   "score": 8.7,
+   "cvss": "8.7 (CVSS v4.0)",
+   "fixed": "8.00.26.00013",
+   "published": "2026-12-02T17:17:28.567 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(2)): newly published in window (NVD 2026-12-02T17:17:28Z). A missing authorization vulnerability in the update component of WatchGuard Endpoint Security agent for Windows allows a local, low-privileged user to call privileged upgrade-scheduling functions. The user can register an arbitrary executable or installer package to run during system shutdown, which results in code execution with SYSTEM privileges. In addition, the component does not check the digital signature of the executable it registers. CVSS v4.0 8.7. Fixed 8.00.26.00013 (WatchGuard PSIRT). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://psirt.watchguard.com/CVE-2026-138724"
+  },
+  {
+   "id": "CVE-2026-142206",
+   "title": "PyPika SQL injection via ClickHouse search and ToFixedString functions (fixed version unconfirmed)",
+   "product": "PyPika through 0.51.1",
+   "score": 8.7,
+   "cvss": "8.7 (CVSS v4.0)",
+   "fixed": "unconfirmed - no fixed release stated in the CNA record",
+   "published": "2026-12-02T17:17:42.527 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)): newly published in window (NVD 2026-12-02T17:17:42Z). PyPika through 0.51.1 contains an sql injection vulnerability that allows attackers to inject SQL through unescaped pattern arguments in ClickHouse search functions and ToFixedString. Attackers controlling Match, Like, NotLike, MultiSearchAny, MultiMatchAny patterns or ToFixedString values can close string literals to bypass tenant filters or read other tables. CVSS v4.0 8.7 (v3.1 7.5). Fixed version NOT stated in the CNA record (VulnCheck advisory). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://www.vulncheck.com/advisories/pypika-through-0.51.1-sql-injection-via-clickhouse-search-and-tofixedstring-functions"
+  },
+  {
+   "id": "CVE-2026-142241",
+   "title": "Mljar Mercury missing authentication on /api/contents -> unauthenticated read/write of notebooks (fixed 3.2.12)",
+   "product": "Mljar Mercury 3.0.1-3.2.11",
+   "score": 8.7,
+   "cvss": "8.7 (CVSS v4.0)",
+   "fixed": "3.2.12",
+   "published": "2026-12-02T17:17:48.120 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)): newly published in window (NVD 2026-12-02T17:17:48Z). Mljar Mercury from 3.0.1 before 3.2.12 contains a missing authentication vulnerability in MercuryContentsHandler that allows unauthenticated attackers to read notebooks via the /api/contents route. Attackers can send GET or PUT requests for any .ipynb file under the contents root to retrieve full notebook JSON, including cell source and saved outputs, despite token or password authentication. CVSS v4.0 8.7 (v3.1 7.5). Fixed 3.2.12 (GHSA-w823-3v59-v22p). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://github.com/mljar/mercury/security/advisories/GHSA-w823-3v59-v22p"
+  },
+  {
    "id": "CVE-2023-46848",
    "title": "Squid FTP URL handling denial of service (remote, unauthenticated)",
    "product": "Squid",
@@ -65936,6 +66304,54 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "epss": null,
    "epss_percentile": null,
    "source": "https://www.advantech.com/en/security-advisory"
+  },
+  {
+   "id": "CVE-2026-142209",
+   "title": "sabre/dav path traversal via percent-encoded dot segments -> read/write files outside DAV root (fixed version unconfirmed)",
+   "product": "sabre/dav through 4.7.1",
+   "score": 8.6,
+   "cvss": "8.6 (CVSS v4.0)",
+   "fixed": "unconfirmed - no fixed release stated in the CNA record",
+   "published": "2026-12-02T17:17:43.003 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)): newly published in window (NVD 2026-12-02T17:17:43Z). sabre/dav through 4.7.1 contains a path traversal vulnerability in Sabre\\DAV\\FS\\Directory that allows remote clients to escape the configured root by sending percent-encoded dot segments that survive URI normalization. Attackers can send GET, PUT or MKCOL requests with %2e%2e segments to read, write or overwrite files and create directories with web server process permissions. CVSS v4.0 8.6 (v3.1 8.1). Fixed version NOT stated in the CNA record (VulnCheck advisory). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://www.vulncheck.com/advisories/sabre-dav-through-4.7.1-path-traversal-via-percent-encoded-dot-segments"
+  },
+  {
+   "id": "CVE-2026-142275",
+   "title": "Filestash MCP OAuth open redirect -> session token theft (fixed commit a634722)",
+   "product": "Filestash",
+   "score": 8.6,
+   "cvss": "8.6 (CVSS v4.0)",
+   "fixed": "commit a6347229a578c7659257b90e2d5f3980d2afdc44 (no release version stated)",
+   "published": "2026-12-02T17:17:55.400 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(3)): newly published in window (NVD 2026-12-02T17:17:55Z). Filestash before commit a634722 contains an open redirect vulnerability in the MCP OAuth flow that allows remote attackers to steal session tokens via an unvalidated redirect_uri. Attackers can lure logged-in users to a crafted /mcp/authorize link, capture the authorization code, and exchange it at /mcp/token for the victim's session token. CVSS v4.0 8.6 (v3.1 8.1). Fixed in commit a634722 (no release version stated). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://github.com/mickael-kerjean/filestash/commit/a6347229a578c7659257b90e2d5f3980d2afdc44"
+  },
+  {
+   "id": "CVE-2026-142296",
+   "title": "Zoraxy ZorxAuth SSO gateway open redirect -> session takeover (fixed version unconfirmed)",
+   "product": "Zoraxy through 3.3.5",
+   "score": 8.6,
+   "cvss": "8.6 (CVSS v4.0)",
+   "fixed": "unconfirmed - no fixed release stated in the CNA record",
+   "published": "2026-12-02T17:17:58.883 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(3)): newly published in window (NVD 2026-12-02T17:17:58Z). Zoraxy through 3.3.5 contains an open redirect token leakage vulnerability in the ZorxAuth SSO gateway handleAuthPage handler that allows unauthenticated attackers to steal one-time session codes via the redirect parameter. Attackers can lure a logged-in user to a gateway link redirecting to an attacker-controlled host, then redeem the leaked session_id code at a protected host to hijack the victim's session. CVSS v4.0 8.6 (v3.1 8.1). Fixed version NOT stated in the CNA record (VulnCheck advisory). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://www.vulncheck.com/advisories/zoraxy-through-3.3.5-session-takeover-via-zorxauth-sso-gateway-redirect"
   },
   {
    "id": "CVE-2025-14025",
@@ -71817,6 +72233,22 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "source": "https://www.dell.com/support/kbdoc/en-cv/000534756/dsa-2026-507-security-update-for-dell-secure-connect-gateway-virtual-edition-multiple-vulnerabilities-version-2"
   },
   {
+   "id": "CVE-2026-142320",
+   "title": "Palmr missing authentication on S3 storage routes -> unauthenticated manage/delete/overwrite stored objects (fixed commit 6d785dc)",
+   "product": "Palmr through 3.3.2-beta",
+   "score": 8.4,
+   "cvss": "8.4 (CVSS v4.0)",
+   "fixed": "commit 6d785dc2b2d13ea41e74ffab6688571f34580b3c (no release version stated)",
+   "published": "2026-12-02T17:18:02.773 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)): newly published in window (NVD 2026-12-02T17:18:02Z). Palmr through 3.3.2-beta contains a missing authentication vulnerability in the s3StorageRoutes plugin that allows unauthenticated attackers to manage stored objects without session or ownership checks. Attackers who learn an object key from a share link can delete files via DELETE /s3/object/:objectName or obtain presigned URLs to overwrite or read files. CVSS v4.0 8.4 (v3.1 7.7). Fixed in commit 6d785dc (no release version stated). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://github.com/kyantech/Palmr/commit/6d785dc2b2d13ea41e74ffab6688571f34580b3c"
+  },
+  {
    "id": "CVE-2018-25442",
    "title": "Baidu UEditor server-side request forgery (catchimage)",
    "product": "Baidu UEditor",
@@ -75393,6 +75825,38 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-137297"
   },
   {
+   "id": "CVE-2026-142187",
+   "title": "GORM SQL injection via Migrator.CreateView (fixed version unconfirmed)",
+   "product": "GORM through 1.31.2",
+   "score": 8.3,
+   "cvss": "8.3 (CVSS v4.0)",
+   "fixed": "unconfirmed - no fixed release stated in the CNA record",
+   "published": "2026-12-02T17:17:39.587 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)): newly published in window (NVD 2026-12-02T17:17:39Z). GORM through 1.31.2 contains an sql injection vulnerability in Migrator.CreateView that allows attackers to inject SQL by supplying bound subquery values containing backslashes. Because logger.ExplainSQL inlines values without escaping backslashes, a backslash-quote sequence terminates the literal early, letting attackers alter view definitions to expose columns like password hashes. CVSS v4.0 8.3 (v3.1 6.5). Fixed version NOT stated in the CNA record (VulnCheck advisory). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://www.vulncheck.com/advisories/gorm-through-1.31.2-sql-injection-via-migrator-createview-on-mysql-and-mariadb"
+  },
+  {
+   "id": "CVE-2026-142332",
+   "title": "Palmr arbitrary file overwrite via reverse-share presigned URLs (fixed commit 6d785dc)",
+   "product": "Palmr through 3.3.2-beta",
+   "score": 8.3,
+   "cvss": "8.3 (CVSS v4.0)",
+   "fixed": "commit 6d785dc2b2d13ea41e74ffab6688571f34580b3c (no release version stated)",
+   "published": "2026-12-02T17:18:04.660 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)): newly published in window (NVD 2026-12-02T17:18:04Z). Palmr through 3.3.2-beta contains an arbitrary file overwrite vulnerability that allows unauthenticated reverse-share link holders to obtain presigned PUT URLs for any object key by supplying an arbitrary objectName. Attackers can call the reverse-shares presigned-url endpoints with another user's object key, bypassing the reverse-share prefix, to overwrite that user's stored files with arbitrary content. CVSS v4.0 8.3 (v3.1 6.5). Fixed in commit 6d785dc (no release version stated). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://github.com/kyantech/Palmr/commit/6d785dc2b2d13ea41e74ffab6688571f34580b3c"
+  },
+  {
    "id": "CVE-2023-39191",
    "title": "Linux kernel eBPF improper input validation \u2014 CAP_BPF user escalates to kernel code execution",
    "product": "Linux kernel (eBPF subsystem)",
@@ -78492,6 +78956,38 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "epss": null,
    "epss_percentile": null,
    "source": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-9g9v-xgwj-697h"
+  },
+  {
+   "id": "CVE-2026-138726",
+   "title": "WatchGuard Endpoint Security XXE -> SYSTEM-level disclosure of local files / SSRF (fixed 8.00.26.00013)",
+   "product": "WatchGuard Endpoint Security",
+   "score": 8.2,
+   "cvss": "8.2 (CVSS v4.0)",
+   "fixed": "8.00.26.00013",
+   "published": "2026-12-02T17:17:28.723 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)): newly published in window (NVD 2026-12-02T17:17:28Z). An XML External Entity (XXE) vulnerability in WatchGuard Endpoint Security's shared XML processing component allows a local attacker to achieve SYSTEM-level disclosure of local files, server-side request forgery, or denial of service by supplying a crafted XML document containing an external entity reference that is loaded by a privileged WatchGuard Endpoint Security service during configuration, plugin manifest, license, or update processing. CVSS v4.0 8.2. Fixed 8.00.26.00013 (WatchGuard PSIRT). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://psirt.watchguard.com/CVE-2026-138726"
+  },
+  {
+   "id": "CVE-2026-142217",
+   "title": "pysaml2 XML signature wrapping in XMLSecurity crypto backend (fixed version unconfirmed)",
+   "product": "pysaml2 through 7.5.5",
+   "score": 8.2,
+   "cvss": "8.2 (CVSS v4.0)",
+   "fixed": "unconfirmed - no fixed release stated in the CNA record",
+   "published": "2026-12-02T17:17:44.223 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (1)+(3)): newly published in window (NVD 2026-12-02T17:17:44Z). IdentityPython pysaml2 through 7.5.5 contains an XML signature wrapping vulnerability in CryptoBackendXMLSecurity.validate_signature() that ignores node_id and accepts any valid ds:Signature in the document. Attackers holding a genuinely signed SAML element can embed it inside a forged message with attacker-chosen content, such as an AuthnRequest, which is accepted as correctly signed. CVSS v4.0 8.2 (v3.1 5.9). Fixed version NOT stated in the CNA record (VulnCheck advisory). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://www.vulncheck.com/advisories/pysaml2-through-7.5.5-xml-signature-wrapping-in-xmlsecurity-crypto-backend"
   },
   {
    "id": "CVE-2023-4853",
@@ -86765,6 +87261,22 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "source": "https://github.com/codeigniter4/CodeIgniter4/security/advisories/GHSA-c29x-ffjj-8r7x"
   },
   {
+   "id": "CVE-2026-142253",
+   "title": "InvoiceShelf RCE via self-updater with TLS verification disabled - MITM installs malicious updates (fixed version unconfirmed)",
+   "product": "InvoiceShelf through 2.4.8",
+   "score": 7.7,
+   "cvss": "7.7 (CVSS v4.0)",
+   "fixed": "unconfirmed - no fixed release stated in the CNA record",
+   "published": "2026-12-02T17:17:51.880 (NVD)",
+   "exploited": false,
+   "kev": false,
+   "poc": false,
+   "status": "ADDED (2026-12-02 12:30 EST hourly, material 4(a), scope (2)): newly published in window (NVD 2026-12-02T17:17:51Z). InvoiceShelf through 2.4.8 contains a remote code execution vulnerability that allows network-positioned attackers to install malicious updates because SiteApi::getRemote() disables TLS certificate verification. Attackers can intercept update traffic, present any certificate, and serve a crafted release zip that Updater.php installs without checksum or signature checks. CVSS v4.0 7.7 (v3.1 7.5) - tracked under scope (2), RCE class in an application, regardless of score; exploitation requires a network position (MITM on update traffic). Fixed version NOT stated in the CNA record (VulnCheck advisory). Corroborated NVD + CVE.org + CIRCL. EPSS unscored (null, FIRST, brand new). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV; VulnCheck KEV single lookup 0 docs.",
+   "epss": null,
+   "epss_percentile": null,
+   "source": "https://www.vulncheck.com/advisories/invoiceshelf-through-2.4.8-rce-via-self-updater-disabled-tls-verification"
+  },
+  {
    "id": "CVE-2026-11774",
    "title": "389 Directory Server SASL integer overflow \u2014 authenticated attacker achieves remote code execution",
    "product": "389 Directory Server (389-ds-base)",
@@ -94529,26 +95041,10 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "epss": 0.00304,
    "epss_percentile": 0.2499,
    "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-65429"
-  },
-  {
-   "id": "CVE-2026-131965",
-   "title": "ActivityPub WordPress plugin unauthenticated arbitrary file upload via remote media cache (CWE-434) - PHP files in uploads retrievable, RCE on servers executing PHP from uploads",
-   "product": "ActivityPub WordPress plugin 8.0.0-9.4.3",
-   "score": null,
-   "cvss": null,
-   "fixed": "9.4.4",
-   "published": "2026-12-02T06:17:25Z (NVD)",
-   "exploited": false,
-   "kev": false,
-   "poc": false,
-   "status": "ADDED (2026-12-02 01:30 EST hourly, material 4(a), scope (2)): newly published in window (NVD 2026-12-02T06:17:25Z). The ActivityPub plugin does not properly validate the remote media it caches when displaying comments, allowing unauthenticated users to get PHP files stored in the uploads directory, which could lead to RCE on servers executing PHP files from there (CWE-434 Unrestricted Upload of File with Dangerous Type). WPScan titles it 'Unauthenticated Arbitrary File Upload via Remote Media Cache' (verified, researcher vizz77, publicly published 2026-11-30). Affected 8.0.0-9.4.3; fixed 9.4.4. No CVSS yet (NVD/CVE.org unscored as of this run); EPSS unscored (null, FIRST). No public PoC; no confirmed in-the-wild exploitation; NOT in CISA KEV (catalog 2026.11.30, 1,810 entries); VulnCheck KEV single lookup 0 documents. RCE is conditional on the server executing PHP from the uploads directory.",
-   "epss": 0.00225,
-   "epss_percentile": 0.14081,
-   "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-131965"
   }
  ],
- "total": 6063,
- "records": 6063
+ "total": 6094,
+ "records": 6094
 }
 </script>
 
@@ -94559,18 +95055,18 @@ document.getElementById("tickerTrack").innerHTML=html+html;
   var pauseBtn=document.getElementById("crtPause"), replayBtn=document.getElementById("crtReplay");
   var reduced=window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var lines=[
-    {t:"C:\\COMFYPWN> daily_scan.exe --date 2026-12-02 --run 11:30 AM ET", c:"bright", p:420},
+    {t:"C:\\COMFYPWN> daily_scan.exe --date 2026-12-02 --run 12:30 PM ET", c:"bright", p:420},
     {t:"", c:"", p:80},
     {t:"Loading feeds ............................", c:"dim", p:120},
     {t:"  NVD API 2.0 ........ [OK]    CISA KEV ......... [OK]", c:"", p:90},
     {t:"  VulnCheck KEV ...... [OK]    CVE.org .......... [OK]", c:"", p:90},
     {t:"  Exploit-DB / Sploitus [OK]   Vendor PSIRTs .... [OK]", c:"", p:260},
     {t:"", c:"", p:80},
-    {t:"Scanning — 6,063 CVEs tracked ...", c:"", p:300},
-{t:"6,063 tracked · 330 exploited · 129 KEV · 647 PoC · EPSS 5,974 scored · 180 above EPSS threshold", c:"", p:200},
+    {t:"Scanning — 6,094 CVEs tracked ...", c:"", p:300},
+{t:"6,094 tracked · 330 exploited · 129 KEV · 649 PoC · EPSS 5,974 scored · 180 above EPSS threshold", c:"", p:200},
 {t:"Next scan: hourly — only material changes alert.", c:"dim", p:400},
-{t:"THIS SCAN 11:30 AM ET — total 6,063, exploited 330", c:"", p:200},
-{t:"LAST SCAN 10:30 AM ET — total 6,055, exploited 329", c:"", p:200},
+{t:"THIS SCAN 12:30 PM ET — total 6,094, exploited 330", c:"", p:200},
+{t:"LAST SCAN 11:30 AM ET — total 6,063, exploited 330", c:"", p:200},
 {t:"  LEAD: CVE-2026-126969 SmarterMail 9.1 · insufficient entropy in Application Passwords -> unauthenticated authentication bypass · FIX Build 9735", c:"warn", p:120},
     {t:"  LEAD: CVE-2026-71519 PrestaShop 8.6 · Webservice API broken access control via customer endpoint -> cross-shop account takeover · FIX 8.2.9 / 9.2.1", c:"warn", p:120},
     {t:"  LEAD: CVE-2026-71531 PrestaShop 8.6 · Webservice API authorization bypass via id_shop parameter -> cross-shop data access · FIX 8.2.9 / 9.2.1", c:"warn", p:120},
@@ -96252,7 +96748,7 @@ function applyCveView(){
   if(meta){
     meta.textContent=filtering
       ? "Showing "+shownH+" of "+totalH+" highlighted drops · "+shownW+" watch picks · "+shownI+" of "+totalI+" in the grouped index"+(q?(' for \u201C'+q+'\u201D'):"")+". Clear the search or tap ALL to reset."
-      : "Showing 6 highlighted drops \u00B7 Ones to Watch and all 6,063 CVEs in the grouped index below are searchable too.";
+      : "Showing 6 highlighted drops \u00B7 Ones to Watch and all 6,094 CVEs in the grouped index below are searchable too.";
   }
 }
 document.querySelectorAll(".filters button").forEach(function(btn){
