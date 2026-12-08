@@ -546,7 +546,7 @@ footer.site .wrap{border-top:1px solid var(--line);padding-top:18px}
     <a class="backlink" href="#feed">← BACK TO THE FEED</a>
     <h1>Where every listing <em>comes from</em></h1>
     <p class="lede">No CVE lands on comfypwn.com from a single feed. Each listing is assembled from the public records, exploitation catalogs, vendor advisories, and telemetry below — <strong>every source name links to its official site</strong>, and every card on the feed links back to the record it came from.</p>
-    <p class="updated">Last updated 7:30 AM ET Dec 8, 2026 — 6,974 CVEs tracked (380 exploited, 139 CISA KEV, 815 with public PoC, 6,691 EPSS-scored). Hourly scans; only material changes alert. Next scan: hourly — only material changes alert.</p>
+    <p class="updated">Last updated 7:30 AM ET Dec 8, 2026 — 6,974 CVEs tracked (380 exploited, 139 CISA KEV, 816 with public PoC, 6,691 EPSS-scored). Hourly scans; only material changes alert. Next scan: hourly — only material changes alert.</p>
 
 
 
@@ -104731,7 +104731,8 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "status": "NEW 4(a) scope (3) (2026-11-26 23:30 EST hourly): privilege escalation in Simple Membership plugin <=4.9.0 \u2014 SwpmLevelForm::role() applies only sanitize_text_field() to the user-supplied 'role' parameter with no allowlist, so an authenticated attacker with Contributor-level access and above can create a membership level specifying the 'administrator' WordPress role, assign themselves to it, and elevate to full Administrator (complete site control: install plugins, edit themes, manage users). CVSS v3.1 7.5. Fixed 4.9.1 (wordpress.org changelog 2026-11-26: only a site administrator can now use a WordPress role with administrator permissions). Exploitation requires the site owner to have lowered the plugin's 'Admin Dashboard Access Permission' setting from its default manage_options to a lesser capability (e.g. edit_posts). Not exploited; not in CISA KEV (catalog 2026.11.25, 1,805 entries) or VulnCheck KEV. No public PoC seen. EPSS null (brand new, unscored). STATUS CHANGE (2026-12-08 07:30 EST hourly): FIRST PUBLIC PoC - GitHub repo 5ilver-bullet/cve-2026-135626-lab; Sploitus listing 06DD755D-7AC6-5475-A010-BA64249CEB34 (RSS pubDate Dec 8 11:19:58Z, surfaced in this run's snapshot). poc False -> True. No confirmed in-the-wild exploitation; not in CISA KEV. EPSS 0.00496/44.199th (2026-12-07 model), unchanged.",
    "epss": 0.00496,
    "epss_percentile": 0.44199,
-   "source": "https://wordpress.org/plugins/simple-membership/"
+   "source": "https://wordpress.org/plugins/simple-membership/",
+   "fixed_versions": "4.9.1"
   },
   {
    "id": "CVE-2026-135627",
@@ -104743,11 +104744,12 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "published": "2026-11-27T04:16:40.387Z (NVD)",
    "exploited": false,
    "kev": false,
-   "poc": false,
-   "status": "NEW 4(a) scope (3) (2026-11-26 23:30 EST hourly): privilege escalation in Simple Membership plugin <=4.9.0 \u2014 bulk_operation_menu() accepts swpm_bulk_change_level_to from $_REQUEST with only sanitize_text_field() and passes it to update_membership_level_and_role() without the 'id != 1' exclusion every other level-selection path enforces, leaving membership level 1 (mapped to the WordPress 'administrator' role on fresh installs) freely selectable as a bulk-change target; an authenticated attacker with Contributor-level access and above can elevate their own account to full Administrator. CVSS v3.1 7.5. Fixed 4.9.1 (wordpress.org changelog 2026-11-26). Exploitation requires the site owner to have lowered the plugin's 'Admin Dashboard Access Permission' setting from its default manage_options to a lesser capability. Not exploited; not in CISA KEV (catalog 2026.11.25, 1,805 entries) or VulnCheck KEV. No public PoC seen. EPSS null (brand new, unscored).",
+   "poc": true,
+   "status": "NEW 4(a) scope (3) (2026-11-26 23:30 EST hourly): privilege escalation in Simple Membership plugin <=4.9.0 \u2014 bulk_operation_menu() accepts swpm_bulk_change_level_to from $_REQUEST with only sanitize_text_field() and passes it to update_membership_level_and_role() without the 'id != 1' exclusion every other level-selection path enforces, leaving membership level 1 (mapped to the WordPress 'administrator' role on fresh installs) freely selectable as a bulk-change target; an authenticated attacker with Contributor-level access and above can elevate their own account to full Administrator. CVSS v3.1 7.5. Fixed 4.9.1 (wordpress.org changelog 2026-11-26). Exploitation requires the site owner to have lowered the plugin's 'Admin Dashboard Access Permission' setting from its default manage_options to a lesser capability. Not exploited; not in CISA KEV (catalog 2026.11.25, 1,805 entries) or VulnCheck KEV. No public PoC seen. EPSS null (brand new, unscored). STATUS CHANGE (2026-12-08 07:30 EST hourly, parent repair): FIRST PUBLIC PoC - same exploit as CVE-2026-135626: GitHub repo 5ilver-bullet/cve-2026-135626-lab, Sploitus listing 06DD755D-7AC6-5475-A010-BA64249CEB34 (README covers CVE-2026-135626 / CVE-2026-135627; 'Simple Membership privilege escalation lets Contributor become Administrator via role field or bulk change' \u2014 the bulk-change vector is this CVE); Sploitus rates it 'Working code 100% confidence this exploit runs' (7 files, 248-line README). The 07:30 run flipped only 135626 and missed this sibling. poc False -> True.",
    "epss": 0.00621,
    "epss_percentile": 0.51295,
-   "source": "https://wordpress.org/plugins/simple-membership/"
+   "source": "https://wordpress.org/plugins/simple-membership/",
+   "fixed_versions": "4.9.1"
   },
   {
    "id": "CVE-2026-137847",
@@ -112757,8 +112759,7 @@ document.getElementById("tickerTrack").innerHTML=html+html;
  ],
  "total": 6974,
  "records": 6974
-}
-</script>
+}</script>
 
 <script>
 /* CRT daily scan — typed, green phosphor, loops */
@@ -112776,7 +112777,7 @@ document.getElementById("tickerTrack").innerHTML=html+html;
     {t:"", c:"", p:60},
     {t:"Scanning — 6,974 CVEs tracked ...", c:"", p:120},
 {t:"New this scan: 3 new CVEs — CVE-2026-137830 HEOS (9.8, unauthenticated firmware update interface, fixed 3.139.175) and CVE-2026-143944 HEOS (9.8, firmware root-filesystem authenticity not verified — unauthenticated persistent RCE as root, fixed 3.139.175), CVE-2026-144014 WordPress Breeze plugin (8.8, PHP file inclusion in versions < 2.6.6, fixed 2.6.6). First public PoCs: CVE-2026-147017 MISP (9.2) and CVE-2026-135626 Simple Membership (7.5). No new CISA KEV listings; no confirmed in-the-wild exploitation.", c:"warn", p:150},
-{t:"6,974 tracked · 380 exploited · 139 KEV · 815 PoC · EPSS 6,691 scored · 198 above EPSS threshold", c:"", p:150},
+{t:"6,974 tracked · 380 exploited · 139 KEV · 816 PoC · EPSS 6,691 scored · 198 above EPSS threshold", c:"", p:150},
 {t:"THIS SCAN 7:30 AM ET total 6,974", c:"", p:150},
 {t:"LAST SCAN 6:30 AM ET total 6,971", c:"", p:150},
 {t:"  LEAD: CVE-2026-137830 HEOS (9.8) — Unauthenticated firmware update interface: missing authentication for a critical function lets a network attacker upload a firmware package with no credential · FIX: 3.139.175 · NOT IN CISA KEV · NO PUBLIC POC · EPSS unscored (null, brand new).", c:"warn", p:120},
