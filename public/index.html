@@ -546,7 +546,7 @@ footer.site .wrap{border-top:1px solid var(--line);padding-top:18px}
     <a class="backlink" href="#feed">← BACK TO THE FEED</a>
     <h1>Where every listing <em>comes from</em></h1>
     <p class="lede">No CVE lands on comfypwn.com from a single feed. Each listing is assembled from the public records, exploitation catalogs, vendor advisories, and telemetry below — <strong>every source name links to its official site</strong>, and every card on the feed links back to the record it came from.</p>
-    <p class="updated">Last updated 8:30 AM ET Dec 8, 2026 — 6,983 CVEs tracked (380 exploited, 139 CISA KEV, 816 with public PoC, 6,691 EPSS-scored). Hourly scans; only material changes alert. Next scan: hourly — only material changes alert.</p>
+    <p class="updated">Last updated 8:30 AM ET Dec 8, 2026 — 6,983 CVEs tracked (380 exploited, 139 CISA KEV, 817 with public PoC, 6,691 EPSS-scored). Hourly scans; only material changes alert. Next scan: hourly — only material changes alert.</p>
 
 
 
@@ -555,8 +555,7 @@ var drops=["CVE-2026-108097 Drupal core Field UI RCE — CVSS 8.1 — IN THE WIL
 var html=drops.map(function(d){return "<span>▸ <b>DROP</b> "+d+"</span>"}).join("");
 document.getElementById("tickerTrack").innerHTML=html+html;
 </script>
-<script id="cveData" type="application/json">
-{
+<script id="cveData" type="application/json">{
  "generated": "2026-12-08T13:30:00Z",
  "last_check": "2026-12-08T13:30:00Z",
  "items": [
@@ -3489,8 +3488,8 @@ document.getElementById("tickerTrack").innerHTML=html+html;
    "published": "2026-06-30T16:16:54.533",
    "exploited": true,
    "kev": true,
-   "poc": false,
-   "status": "NEW - MATERIAL 4(a)/4(c) (2026-11-23 12:30 EST hourly, BASELINE MISS): CVE published 2026-06-30, never tracked before; surfaced via Sploitus 'coldfusion-rds-detection' item 2026-11-23T16:16:56Z. CVSS 10.0 v3.1 (Adobe). EXPLOITED IN THE WILD (Adobe APSB26-68: exploited in limited attacks). CISA KEV since 2026-07-07 (due 2026-07-10, verified directly in KEV JSON feed); VulnCheck KEV since 2026-07-02 (single-CVE lookup, 1 doc, verified this run). Fixed 2025 Update 10 / 2023 Update 21. EPSS 0.42388/98.734th (above threshold). Same APSB26-68 updates also fix five more 10.0 unauth RCEs (CVE-2026-48276/48277/48281/48316/48283) - none KEV-listed (CISA + VulnCheck verified this run), not added per the Oct 24 no-backfill precedent. Scope (1) CVSS 10.0 + (2) RCE class + exploited/KEV.",
+   "poc": true,
+   "status": "NEW - MATERIAL 4(a)/4(c) (2026-11-23 12:30 EST hourly, BASELINE MISS): CVE published 2026-06-30, never tracked before; surfaced via Sploitus 'coldfusion-rds-detection' item 2026-11-23T16:16:56Z. CVSS 10.0 v3.1 (Adobe). EXPLOITED IN THE WILD (Adobe APSB26-68: exploited in limited attacks). CISA KEV since 2026-07-07 (due 2026-07-10, verified directly in KEV JSON feed); VulnCheck KEV since 2026-07-02 (single-CVE lookup, 1 doc, verified this run). Fixed 2025 Update 10 / 2023 Update 21. EPSS 0.42388/98.734th (above threshold). Same APSB26-68 updates also fix five more 10.0 unauth RCEs (CVE-2026-48276/48277/48281/48316/48283) - none KEV-listed (CISA + VulnCheck verified this run), not added per the Oct 24 no-backfill precedent. Scope (1) CVSS 10.0 + (2) RCE class + exploited/KEV. STATUS CHANGE (2026-12-08 08:30 EST hourly, parent repair): FIRST PUBLIC PoC - GitHub repo Jonathan1010 (Sploitus listing 72A8CEC6-D51C-52FB-969B-9993DE7A80D4, 'Adobe Coldfusion - PoC exploit for CVE-2026-48282'); Sploitus rates it 'Working code 100% confidence this exploit runs' (3 files, 160-line README); usage is scanner + exploit (python3 scanner.py urls.txt, python3 exploit.py) \u2014 the Jonathan1010 scanner+exploit pattern, not detector-only. The 08:30 run declined this per the 49869 precedent, which governs ADDING an untracked KEV-listed CVE, not a poc flip on an already-tracked CVE; for a tracked record a new public PoC is a 4(c) status change. Already exploited in the wild and CISA KEV-listed since 2026-07-07; no change to exploited/kev. poc False -> True.",
    "epss": 0.99903,
    "epss_percentile": 0.99965,
    "source": "https://nvd.nist.gov/vuln/detail/CVE-2026-48282",
@@ -112913,8 +112912,7 @@ document.getElementById("tickerTrack").innerHTML=html+html;
  ],
  "total": 6983,
  "records": 6983
-}
-</script>
+}</script>
 
 <script>
 /* CRT daily scan — typed, green phosphor, loops */
@@ -112932,7 +112930,7 @@ document.getElementById("tickerTrack").innerHTML=html+html;
     {t:"", c:"", p:60},
     {t:"Scanning — 6,983 CVEs tracked ...", c:"", p:120},
 {t:"New this scan: 9 new CVEs — a Siemens batch of 6 leads: CVE-2026-121879 SICAM FCM Configurator (9.8, path traversal → arbitrary code execution, NO FIX), CVE-2026-133110 SIMATIC filebrowser (8.9, authenticated read/write of system files, NO FIX), CVE-2026-103862 Polarion (8.8, path traversal → RCE, fixed V2506.2610), CVE-2026-135681 SIMATIC CSRF (8.5, NO FIX), CVE-2026-136161 SIMATIC PUT/GET out-of-bounds read (8.2, NO FIX) and CVE-2026-136162 SIMATIC BRCV DoS (8.2, NO FIX) — five of the six with NO FIX. Plus CVE-2026-147264 MISP (8.7, denial of service, fixed 2.5.54), CVE-2026-33859 Polarion (8.7, DoS, fixed V2506.2512) and CVE-2026-33860 Polarion (8.6, SSRF → RCE, fixed V2506.2610). F5 K000164455: nghttp2 CVE-2026-27135 (High 7.5) — BIG-IP CNF + BIG-IP Next for Kubernetes 2.2.0–2.2.2 vulnerable, fix 2.2.3. No new CISA KEV listings; no confirmed in-the-wild exploitation.", c:"warn", p:150},
-{t:"6,983 tracked · 380 exploited · 139 KEV · 816 PoC · EPSS 6,691 scored · 198 above EPSS threshold", c:"", p:150},
+{t:"6,983 tracked · 380 exploited · 139 KEV · 817 PoC · EPSS 6,691 scored · 198 above EPSS threshold", c:"", p:150},
 {t:"THIS SCAN 8:30 AM ET total 6,983", c:"", p:150},
 {t:"LAST SCAN 7:30 AM ET total 6,974", c:"", p:150},
 {t:"  LEAD: CVE-2026-121879 Siemens SICAM FCM Configurator (9.8) — Directory path traversal: an unauthenticated attacker overwrites local files, which can lead to arbitrary code execution · NO FIX (Siemens SSA-924499: no fix available) · NOT IN CISA KEV · NO PUBLIC POC · EPSS unscored (null, brand new).", c:"warn", p:120},
